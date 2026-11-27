@@ -1,0 +1,6 @@
+Add your CV here as:
+  cv.pdf
+
+Referenced in index.html:
+  - Hero "View CV" button (media/cv.pdf)
+  - Contact "Download CV" link (media/cv.pdf)

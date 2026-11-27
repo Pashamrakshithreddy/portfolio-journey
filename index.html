@@ -1,211 +1,1369 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="color-scheme" content="light"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Pasham Rakshith Reddy — A Journey in Engineering & Research</title>
-<meta name="description" content="Portfolio of Pasham Rakshith Reddy: AI/ML, computer vision, NLP and embedded AI.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500&display=swap">
+<meta name="description" content="Portfolio of Pasham Rakshith Reddy: AI/ML, computer vision, NLP, multimodal learning and embedded AI.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap">
 <style>
-:root{--bg:#FFFFFF;--cream:#FFF1E4;--ink:#1d1b19;--grey:#6f6a64;--line:#e6dfd7;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Inter',system-ui,sans-serif;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{
+  --bg:#FFFFFF;--cream:#FFF1E4;--ink:#1d1b19;--grey:#6f6a64;--line:#e6dfd7;
+  --serif:'Cormorant Garamond',Georgia,serif;--sans:'Inter',system-ui,sans-serif;
+  --max:1160px;--pad:max(6vw,calc((100% - var(--max))/2));--secy:clamp(72px,8.5vw,116px);
+  color-scheme:light;box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)
+}
 :root:not([data-theme="light"]){--bg:#FFFFFF;--cream:#FFF1E4;--ink:#1d1b19}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:64px}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.7 var(--sans)}
-a{color:inherit}h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;line-height:1.02}
-h2{font-size:clamp(2.2rem,5vw,4.2rem)}
-.meta{font:500 .72rem var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--grey)}
-section{padding:110px 6vw}.wrap{max-width:1160px;margin:auto}.cream{background:var(--cream)}
-#bar{position:fixed;top:0;left:0;height:2px;background:var(--ink);width:0;z-index:30}
-nav{position:fixed;top:2px;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:16px 6vw;background:rgba(255,255,255,.88);backdrop-filter:blur(8px)}
-nav b{font:500 1.25rem var(--serif);color:#1d1b19}nav .l{display:flex;gap:26px}
-nav .l a{text-decoration:none;font:.8rem var(--sans);color:var(--grey);padding:4px 0;background:linear-gradient(var(--ink),var(--ink)) 0 100%/0 1px no-repeat;transition:.35s}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.7 var(--sans);overflow-x:clip}
+a{color:inherit}
+img,video{max-width:100%}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:400;margin:0;line-height:1.05}
+h2{font-size:clamp(2.2rem,5vw,4.1rem)}
+.meta{font:500 .72rem/1.4 var(--sans);letter-spacing:.15em;text-transform:uppercase;color:var(--grey);margin:0}
+section,.journey,.hero{padding:var(--secy) var(--pad)}
+.wrap{max-width:none;margin:0}
+.cream{background:var(--cream)}
+#bar{position:fixed;top:0;left:0;height:2px;background:var(--ink);width:0;z-index:40}
+nav{position:fixed;top:2px;left:0;right:0;z-index:30;display:flex;justify-content:space-between;align-items:center;padding:14px var(--pad);background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav b{font:500 1.25rem var(--serif);color:var(--ink);white-space:nowrap}
+nav .l{display:flex;gap:24px;flex-wrap:wrap}
+nav .l a{text-decoration:none;font:.8rem var(--sans);color:var(--grey);padding:6px 0;background:linear-gradient(var(--ink),var(--ink)) 0 100%/0 1px no-repeat;transition:.3s}
 nav .l a:hover,nav .l a.on{color:var(--ink);background-size:100% 1px}
-#mb{display:none;-webkit-appearance:none;appearance:none;background:#fff;color:#1d1b19;-webkit-text-fill-color:#1d1b19;border:1px solid #1d1b19;font:500 .85rem var(--sans);letter-spacing:.06em;cursor:pointer;border-radius:0}
-.hero{min-height:100svh;display:grid;grid-template-columns:1.2fr .8fr;gap:6vw;align-items:center;padding-top:130px}
-.hero h1{font-size:clamp(2.6rem,7vw,5.6rem)}.hero h1 i{color:var(--grey)}
-.lede{font:italic 1.7rem/1.25 var(--serif);margin:1.6rem 0 1rem}
-.row{display:flex;flex-wrap:wrap;gap:12px 26px;margin-top:1.6rem;align-items:center}
-.btn{padding:13px 26px;background:var(--ink);color:#fff;text-decoration:none;font:.8rem var(--sans);letter-spacing:.06em;transition:.3s}.btn:hover{background:#4a443d}
-.tl{font:.85rem var(--sans);text-decoration:none;border-bottom:1px solid var(--ink)}
-.ph{position:relative;background:var(--cream);border:1px dashed #cdbfae;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;font:.68rem var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--grey);overflow:hidden}
-.ph img,.ph video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.portrait{aspect-ratio:4/5;max-height:72vh}
+#mb{display:none;-webkit-appearance:none;appearance:none;background:#fff;color:var(--ink);-webkit-text-fill-color:var(--ink);border:1px solid var(--ink);font:500 .85rem var(--sans);letter-spacing:.06em;cursor:pointer;border-radius:0;min-height:44px;min-width:72px;padding:0 16px}
+
+.hero{min-height:100svh;display:grid;grid-template-columns:1.2fr .8fr;gap:5vw;align-items:center;padding-top:calc(var(--secy) + 44px)}
+.hero h1{font-size:clamp(2.5rem,6.8vw,5.4rem);margin-top:.5rem;overflow-wrap:anywhere}
+.hero h1 i{color:var(--grey)}
+.lede{font:italic 1.65rem/1.25 var(--serif);margin:1.4rem 0 .9rem}
+.row{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:1.5rem;align-items:center}
+.btn{padding:12px 24px;background:var(--ink);color:#fff;text-decoration:none;font:.8rem var(--sans);letter-spacing:.06em;border:1px solid var(--ink);cursor:pointer;min-height:44px;display:inline-flex;align-items:center;gap:8px;transition:background .25s,color .25s}
+.btn:hover{background:#4a443d;border-color:#4a443d}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--cream)}
+.tl{font:.85rem var(--sans);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px;min-height:44px;display:inline-flex;align-items:center}
+.btn:active{transform:scale(.98)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+
+/* Media frames */
+.ph{position:relative;background:var(--cream);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;font:.72rem var(--sans);letter-spacing:.08em;color:var(--grey);overflow:hidden}
+.ph.ok{border:0;background:transparent;padding:0}
+.ph img,.ph video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.portrait{aspect-ratio:1/1;max-height:70vh;border-radius:2px}
+.portrait.ok{width:min(100%,calc(70vh * var(--ar,1)));justify-self:center;box-shadow:0 12px 32px rgba(29,27,25,.08)}
+
 .two{display:grid;grid-template-columns:1fr 1.2fr;gap:6vw}
-.tags{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:1.4rem}.tags span{font:italic 1.2rem var(--serif);border-bottom:1px solid var(--line)}
-/* journey */
-.journey{position:relative;padding:110px 6vw 60px}
-.jgrid{display:grid;grid-template-columns:300px 1fr;gap:5vw;max-width:1160px;margin:auto}
-.sticky{position:sticky;top:90px;align-self:start;height:max-content}
-.yr{font:400 clamp(5rem,11vw,9rem)/.9 var(--serif);transition:opacity .4s}
-.loc{font:italic 1.4rem var(--serif);margin-top:.6rem;color:var(--grey)}
+.tags{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:1.4rem}
+.tags span{font:italic 1.15rem var(--serif);border-bottom:1px solid var(--line)}
+
+/* Journey */
+.jgrid{display:grid;grid-template-columns:280px 1fr;gap:5vw}
+.sticky{position:sticky;top:96px;align-self:start;height:max-content}
+.yr{font:400 clamp(4.8rem,10vw,8.4rem)/.9 var(--serif);transition:opacity .3s}
+.loc{font:italic 1.3rem/1.3 var(--serif);margin-top:.6rem;color:var(--grey)}
 .ms{position:relative;padding-left:46px}
 .route{position:absolute;left:0;top:0;width:24px;height:100%}
-.route path{fill:none;stroke:var(--line);stroke-width:1.5}.route #rp{stroke:var(--ink)}
-.stop{padding:0 0 130px;position:relative}
-.stop:before{content:"";position:absolute;left:-39px;top:12px;width:11px;height:11px;border:1px solid var(--ink);background:var(--bg);border-radius:50%;transition:.4s}
+.route path{fill:none;stroke:var(--line);stroke-width:1.5}
+.route #rp{stroke:var(--ink)}
+.stop{padding:0 0 92px;position:relative}
+.stop:last-child{padding-bottom:24px}
+.stop:before{content:"";position:absolute;left:-39px;top:12px;width:11px;height:11px;border:1px solid var(--ink);background:var(--bg);border-radius:50%;transition:.35s}
 .stop.act:before{background:var(--ink)}
 .stop .yy{display:none}
-.stop h3{font-size:clamp(1.8rem,3.4vw,2.6rem);margin:.4rem 0 .8rem}
-.stop .ph{aspect-ratio:3/2;margin:1.4rem 0}.stop .ph.b{aspect-ratio:4/5;width:60%;margin-left:auto;margin-top:-4rem;box-shadow:0 0 0 10px var(--bg)}
-.note{font:.78rem var(--sans);color:var(--grey);background:var(--cream);padding:8px 12px;display:inline-block}
-/* achievements */
-.ach{display:grid;grid-template-columns:140px 1fr;gap:24px;padding:26px 0;border-top:1px solid #e5d3bf;align-items:baseline}
-.ach b{font:400 2rem var(--serif)}.ach p{margin:0}
-/* gallery */
-.hs{display:flex;gap:2.5vw;overflow-x:auto;padding:0 6vw 30px;scroll-snap-type:x proximity}
-.hs figure{margin:0;flex:none;width:min(70vw,640px);scroll-snap-align:start}.hs .ph{aspect-ratio:3/2}.hs figure:nth-child(even) .ph{aspect-ratio:4/5;margin-top:40px}
-.hs figcaption{font:italic 1.05rem var(--serif);color:var(--grey);margin-top:8px}
-/* projects */
-.pj{display:grid;grid-template-columns:1fr 1fr;gap:5vw;padding:70px 0;border-top:1px solid var(--line);align-items:center}
-.pj:nth-child(even) .ph{order:2}.pj .ph{aspect-ratio:16/11;transition:transform .8s}.pj:hover .ph{transform:scale(1.015)}
-.pj h3{font-size:clamp(2.2rem,4.5vw,3.6rem)}.pj .st{font:.8rem var(--sans);color:var(--grey);margin:1rem 0}
-.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:36px}.sk h3{font-size:1.6rem;border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:10px}.sk p{margin:0;color:var(--grey);font-size:.95rem}
-.ri{border-top:1px solid var(--line);padding:18px 0;cursor:pointer;display:grid;grid-template-columns:1fr 2fr;gap:3vw;background:none;border-left:0;border-right:0;border-bottom:0;width:100%;text-align:left;font:inherit;color:inherit}
-.ri h3{font-size:1.9rem}.ri p{margin:0;color:var(--grey);opacity:.0;max-height:0;overflow:hidden;transition:.45s}.ri:hover p,.ri:focus-visible p,.ri.o p{opacity:1;max-height:120px}
-.cta{text-align:center}.cta h2{max-width:900px;margin:1rem auto 2rem}
-footer{padding:36px 6vw;text-align:center;font:.75rem var(--sans);color:var(--grey);border-top:1px solid var(--line)}
-.rev{opacity:0;transform:translateY(32px)}
-@media(max-width:1024px){nav .l{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:8px 6vw 16px;gap:0;max-height:calc(100svh - 64px);overflow-y:auto;border-top:1px solid var(--line);box-shadow:0 12px 24px rgba(0,0,0,.06)}nav .l.open{display:flex}nav .l a{padding:14px 0;font-size:1rem;border-bottom:1px solid var(--line);background:none}#mb{display:block;min-height:44px;min-width:72px;padding:0 16px}.jgrid{grid-template-columns:1fr}.sticky{display:none}.stop .yy{display:block;font:400 4.5rem/1 var(--serif)}.hero{padding-top:110px}.portrait{max-height:60vh;max-width:460px}}
-@media(max-width:820px){
- .hero,.two,.pj,.ri{grid-template-columns:1fr}.pj:nth-child(even) .ph{order:0}section{padding:80px 6vw}
- .jgrid{grid-template-columns:1fr}.sticky{display:none}.stop .yy{display:block;font:400 4.5rem/1 var(--serif)}.stop .ph.b{width:75%}.ach{grid-template-columns:1fr;gap:4px}}
-html{overflow-x:clip}img,video{max-width:100%}.btn,.tl{min-height:44px;display:inline-flex;align-items:center}
-:focus-visible{outline:2px solid var(--ink);outline-offset:3px}.btn:active{transform:scale(.98)}.ri:active,#mb:active{background:var(--cream)}
-@media(hover:none){.ri p{opacity:1;max-height:200px}.pj:hover .ph{transform:none}}
-@media(max-width:520px){.hs figure{width:82vw}.hs{overscroll-behavior-x:contain}.meta{font-size:.78rem}.hero h1{word-break:normal;overflow-wrap:anywhere}.row{gap:10px 18px}.stop{padding-bottom:90px}}
-@media(max-height:480px) and (orientation:landscape){.hero{min-height:auto;padding-top:90px;padding-bottom:50px}.portrait{max-height:70vh}}
-@media(min-width:1700px){.wrap,.jgrid{max-width:1400px}body{font-size:18px}.hero h1{font-size:6.5rem}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rev{opacity:1!important;transform:none!important}}
-:root{--max:1160px;--pad:max(6vw,calc((100% - var(--max))/2));--secy:clamp(72px,9vw,120px)}
-@media(min-width:1700px){:root{--max:1400px}}
-nav,section,.journey,.hero,footer{padding-left:var(--pad);padding-right:var(--pad)}
-section,.journey{padding-top:var(--secy);padding-bottom:var(--secy)}
-.wrap,.jgrid{max-width:none;margin-left:0;margin-right:0}
-.hero{padding-top:calc(var(--secy) + 40px);padding-bottom:var(--secy)}
-.hs{padding-left:var(--pad);padding-right:var(--pad);scroll-padding-left:var(--pad)}
-.tl{border-bottom:0;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
-@media(max-height:480px) and (orientation:landscape){.hero{padding-top:90px;padding-bottom:50px}}
-@media(max-width:1024px){.two,.pj,.ri{grid-template-columns:1fr}.pj:nth-child(even) .ph{order:0}.two{gap:2rem}}
+.stop h3{font-size:clamp(1.75rem,3.2vw,2.5rem);margin:.4rem 0 .8rem}
+.stop-copy{min-width:0}
+.stop-copy p{margin:0 0 .5rem;color:var(--ink)}
+.stop-media{display:flex;flex-wrap:wrap;gap:18px;align-items:flex-start;margin:1.4rem 0 0}
+.stop .ph{width:100%;aspect-ratio:3/2;margin:0}
+.stop .ph.ok{width:min(100%,calc(48vh * var(--ar,1.5)));border-radius:2px;box-shadow:0 8px 24px rgba(29,27,25,.06)}
+.stop.one{display:grid;grid-template-columns:1fr minmax(230px,330px);gap:24px 40px;align-items:start}
+.stop.one .stop-media{margin:0;justify-content:flex-end}
+.stop.one .ph.ok{width:min(100%,330px,calc(44vh * var(--ar,1)))}
+.stop-media.pair{flex-wrap:nowrap;gap:0}
+.stop-media.pair .ph{width:52%;flex:0 0 auto}
+.stop-media.pair .ph.ok{width:min(52%,calc(44vh * var(--ar,.75)));height:auto}
+.stop-media.pair .ph:first-child{z-index:1}
+.stop-media.pair .ph:nth-child(2){margin-left:calc(-1 * clamp(24px,6%,52px));margin-top:clamp(30px,6vw,64px);z-index:2;box-shadow:0 0 0 10px var(--bg),0 14px 32px rgba(29,27,25,.12)}
+
+/* Achievements */
+.ach{display:grid;grid-template-columns:180px 1fr;gap:24px;padding:24px 0;border-top:1px solid #e5d3bf;align-items:baseline}
+.ach b{font:400 1.85rem/1.15 var(--serif)}
+.ach p{margin:0}
+
+/* Winning moments gallery */
 .wm-pin{padding:var(--secy) 0}
-.hs{display:flex;gap:2.5vw;overflow-x:auto;scroll-snap-type:none;scrollbar-width:thin;padding-bottom:12px}.hs figure{flex:none}
-.hs figure,.hs figure:nth-child(even){width:auto;margin:0}.hs .ph,.hs figure:nth-child(even) .ph{height:clamp(200px,46svh,440px);aspect-ratio:3/2;width:auto;margin-top:0}.hs figure:nth-child(even) .ph{aspect-ratio:4/5}
-.wmc{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:0 var(--pad);margin-top:1.4rem}.wmc button{min-height:44px;min-width:44px;padding:0 16px;background:#fff;border:1px solid #1d1b19;color:#1d1b19;font:500 .8rem var(--sans);cursor:pointer;border-radius:0}.wmc button:hover{background:var(--cream)}.wmc .meta{flex:1 1 220px}
-</style></head><body>
+.hs{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:thin;padding:0 var(--pad) 16px;scroll-padding-left:var(--pad);overscroll-behavior-x:contain}
+.hs figure{margin:0;flex:none;width:auto;scroll-snap-align:start}
+.hs .ph{height:clamp(180px,min(44svh,calc(84vw / var(--ar,1.5))),420px);aspect-ratio:3/2;width:auto;margin-top:0;border-radius:2px}
+.hs figcaption{font:italic 1.02rem/1.35 var(--serif);color:var(--grey);margin-top:10px;max-width:340px}
+.wmc{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:0 var(--pad);margin-top:1.2rem}
+.wmc button{min-height:44px;min-width:44px;padding:0 16px;background:#fff;border:1px solid var(--ink);color:var(--ink);font:500 .8rem var(--sans);cursor:pointer;border-radius:0}
+.wmc button:hover{background:var(--cream)}
+
+/* Projects */
+.pj{display:grid;grid-template-columns:1fr 1fr;gap:4.5vw;padding:64px 0;border-top:1px solid var(--line);align-items:center}
+.pj:nth-child(even) .pj-vis{order:2}
+.pj-vis{min-width:0;display:flex;flex-direction:column;gap:8px}
+.pj-vis .ph.ok{width:min(100%,calc(52vh * var(--ar,1.45)));border-radius:2px;box-shadow:0 8px 24px rgba(29,27,25,.06)}
+.pj-cap{font:italic .98rem/1.35 var(--serif);color:var(--grey)}
+.pj h3{font-size:clamp(2.1rem,4vw,3.3rem);margin:.35rem 0 .7rem}
+.pj-num{font:500 .72rem var(--sans);letter-spacing:.16em;color:var(--grey);margin-bottom:.35rem;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.badge{display:inline-block;padding:3px 9px;border:1px solid var(--line);background:var(--cream);font:500 .66rem/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--ink)}
+.pj .st{font:.82rem/1.5 var(--sans);color:var(--grey);margin:1rem 0 1.3rem}
+
+/* Restrained Architecture Preview Card (when no project photo exists) */
+.arch-card{background:var(--bg);border:1px solid var(--line);padding:22px;display:flex;flex-direction:column;gap:16px}
+.arch-card-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.arch-flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.arch-node{padding:8px 12px;border:1px solid var(--line);background:var(--cream);font:500 .78rem/1.35 var(--sans);color:var(--ink)}
+.arch-arrow{font:.85rem var(--sans);color:var(--grey)}
+.arch-layers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.arch-mini{border-top:1px solid var(--line);padding-top:8px}
+.arch-mini b{display:block;font:500 .68rem/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--grey);margin-bottom:3px}
+.arch-mini span{font:.82rem/1.4 var(--sans);color:var(--ink)}
+
+/* Project Detail Overlay */
+.pd-modal{position:fixed;inset:0;z-index:60;background:var(--bg);overflow-y:auto;display:none}
+.pd-modal.open{display:block}
+.pd-bar{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px var(--pad);background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.pd-nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.pd-btn{min-height:40px;padding:0 14px;background:#fff;border:1px solid var(--ink);color:var(--ink);font:500 .78rem var(--sans);cursor:pointer;display:inline-flex;align-items:center;gap:6px;text-decoration:none}
+.pd-btn:hover{background:var(--cream)}
+.pd-body{max-width:960px;margin:0 auto;padding:clamp(32px,5vw,64px) var(--pad) 96px}
+.pd-head{padding-bottom:32px;border-bottom:1px solid var(--line)}
+.pd-head h2{font-size:clamp(2.4rem,5.5vw,4.2rem);margin:.5rem 0 .6rem}
+.pd-sub{font:italic 1.45rem/1.3 var(--serif);color:var(--grey);margin:0 0 1.2rem}
+.pd-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:32px}
+.pd-sec{padding:28px 0;border-bottom:1px solid var(--line)}
+.pd-sec:last-child{border-bottom:0}
+.pd-sec h3{font-size:clamp(1.5rem,2.5vw,2rem);margin:0 0 12px}
+.pd-sec p{margin:0 0 10px;color:var(--ink)}
+.pd-list{margin:8px 0 0;padding-left:20px;display:grid;gap:8px}
+.pd-steps{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
+.pd-steps li{display:grid;grid-template-columns:32px 1fr;gap:12px;align-items:baseline;padding:10px 14px;border:1px solid var(--line);background:var(--bg)}
+.pd-steps b{font:500 .75rem var(--sans);color:var(--grey)}
+.pd-pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.pd-pills span{padding:5px 11px;border:1px solid var(--line);background:var(--cream);font:.8rem var(--sans)}
+
+/* Full Architecture Diagram inside Detail Page */
+.diag{border:1px solid var(--line);background:var(--bg);padding:20px;margin-top:12px;display:grid;gap:14px}
+.diag-cap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.diag-layers{display:grid;gap:12px}
+.diag-layer{border:1px solid var(--line);padding:14px;background:#fff}
+.diag-layer-t{font:500 .68rem/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--grey);margin-bottom:10px}
+.diag-nodes{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.diag-box{padding:10px 14px;border:1px solid var(--ink);background:var(--cream);min-width:130px;flex:1 1 150px}
+.diag-box strong{display:block;font:600 .82rem/1.3 var(--sans);color:var(--ink)}
+.diag-box small{display:block;font:.74rem/1.35 var(--sans);color:var(--grey);margin-top:3px}
+.diag-arr{font:500 1rem var(--sans);color:var(--ink);flex:0 0 auto}
+.diag-down{text-align:center;font:.95rem var(--sans);color:var(--grey);line-height:1}
+.diag-split{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:6px}
+.diag-path{border:1px solid var(--line);padding:10px 12px;background:var(--cream)}
+.diag-path strong{display:block;font:600 .78rem/1.3 var(--sans)}
+.diag-path small{display:block;font:.75rem/1.4 var(--sans);color:var(--grey);margin-top:4px}
+.pd-media{margin-top:14px}
+.pd-media img{display:block;max-height:420px;width:auto;max-width:100%;border:1px solid var(--line);border-radius:2px}
+.pd-note{padding:14px 16px;background:var(--cream);border:1px solid var(--line);font:.88rem/1.55 var(--sans);color:var(--ink);margin-top:10px}
+
+/* Skills, Research, CTA, Footer */
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px}
+.sk h3{font-size:1.6rem;border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:10px}
+.sk p{margin:0;color:var(--grey);font-size:.95rem}
+.ri{border-top:1px solid var(--line);padding:18px 0;cursor:pointer;display:grid;grid-template-columns:1fr 2fr;gap:3vw;background:none;border-left:0;border-right:0;border-bottom:0;width:100%;text-align:left;font:inherit;color:inherit}
+.ri h3{font-size:1.85rem}
+.ri p{margin:0;color:var(--grey);opacity:0;max-height:0;overflow:hidden;transition:.4s}
+.ri:hover p,.ri:focus-visible p,.ri.o p{opacity:1;max-height:140px}
+.cta{text-align:center}
+.cta h2{max-width:900px;margin:1rem auto 2rem}
+footer{padding:34px var(--pad);text-align:center;font:.78rem var(--sans);color:var(--grey);border-top:1px solid var(--line)}
+.rev{opacity:0;transform:translateY(24px);transition:opacity .65s ease,transform .65s ease}
+.rev.in{opacity:1;transform:none}
+
+@media(max-width:1024px){
+  nav .l{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:8px var(--pad) 16px;gap:0;max-height:calc(100svh - 64px);overflow-y:auto;border-top:1px solid var(--line);box-shadow:0 12px 24px rgba(0,0,0,.06)}
+  nav .l.open{display:flex}
+  nav .l a{padding:14px 0;font-size:1rem;border-bottom:1px solid var(--line);background:none}
+  #mb{display:block}
+  .jgrid,.two,.pj,.ri,.pd-grid{grid-template-columns:1fr}
+  .two{gap:2rem}
+  .pj:nth-child(even) .pj-vis{order:0}
+  .sticky{display:none}
+  .stop .yy{display:block;font:400 4.2rem/1 var(--serif)}
+  .portrait{max-height:60vh;max-width:440px}
+  .portrait.ok{width:min(100%,440px,calc(60vh * var(--ar,1)))}
+}
+@media(max-width:820px){
+  .hero,.stop.one{grid-template-columns:1fr}
+  .hero{padding-top:96px;gap:2rem;min-height:auto}
+  .portrait.ok{width:min(100%,360px,calc(52vh * var(--ar,1)));justify-self:center}
+  .stop.one .stop-media{justify-content:flex-start;margin-top:.5rem}
+  .stop.one .ph.ok{width:min(100%,340px,calc(50vh * var(--ar,1)))}
+  .ach{grid-template-columns:1fr;gap:6px}
+  .diag-split,.arch-layers{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+  .ms{padding-left:34px}
+  .stop:before{left:-27px}
+  .stop-media.pair .ph{width:53%}
+  .stop-media.pair .ph.ok{width:min(53%,calc(max(260px,44vh) * var(--ar,.75)))}
+  .stop-media.pair .ph:nth-child(2){margin-left:calc(-1 * clamp(16px,7%,32px));margin-top:clamp(22px,7vw,44px);box-shadow:0 0 0 6px var(--bg),0 10px 24px rgba(29,27,25,.12)}
+  .diag-arr{display:none}
+}
+@media(max-width:520px){
+  .meta{font-size:.74rem}
+  .row{gap:10px 18px}
+  .stop{padding-bottom:72px}
+  .stop .yy{font-size:3.4rem}
+  .pj{padding:48px 0}
+}
+@media(max-height:480px) and (orientation:landscape){
+  .hero{min-height:auto;padding-top:88px;padding-bottom:44px}
+  .portrait{max-height:70vh}
+  .portrait.ok{width:min(100%,calc(70vh * var(--ar,1)))}
+}
+@media(min-width:1700px){
+  :root{--max:1360px}
+  body{font-size:18px}
+  .hero h1{font-size:6.2rem}
+}
+@media(hover:none){
+  .ri p{opacity:1;max-height:200px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rev{opacity:1!important;transform:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
 <div id="bar"></div>
-<nav aria-label="Primary"><b>P. Rakshith Reddy</b><button id="mb" aria-expanded="false">Menu</button>
-<div class="l" id="nl"><a href="#home">Home</a><a href="#about">About</a><a href="#journey">Journey</a><a href="#achievements">Achievements</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+<nav aria-label="Primary">
+  <b>P. Rakshith Reddy</b>
+  <button id="mb" aria-expanded="false" aria-controls="nl">Menu</button>
+  <div class="l" id="nl">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#journey">Journey</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#projects">Projects</a>
+    <a href="#research">Research</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
 
-<header class="hero" id="home"><div>
-<p class="meta">AI / ML · Research-oriented engineer</p>
-<h1>Pasham<br>Rakshith <i>Reddy</i></h1>
-<p class="lede">Building ideas. Exploring intelligence. Creating impact.</p>
-<p style="max-width:520px;color:var(--grey)">Computer Science (Data Science) student working on computer vision, NLP, multimodal learning and embedded AI.</p>
-<div class="row"><a class="btn" href="media/cv.pdf">View CV</a><a class="tl" href="#journey">Explore my journey ↓</a><a class="tl" href="https://github.com/Pashamrakshithreddy">GitHub</a><a class="tl" href="https://www.linkedin.com/in/pashamrakshithreddy/">LinkedIn</a></div></div>
-<div class="ph portrait" data-src="media/profile/profile.jpg">Profile photo — media/profile/profile.jpg</div></header>
+<header class="hero" id="home">
+  <div>
+    <p class="meta">AI / ML · Research-oriented engineer</p>
+    <h1>Pasham<br>Rakshith <i>Reddy</i></h1>
+    <p class="lede">Building ideas. Exploring intelligence. Creating impact.</p>
+    <p style="max-width:520px;color:var(--grey)">Computer Science (Data Science) undergraduate working on computer vision, NLP, multimodal learning, and embedded AI systems.</p>
+    <div class="row">
+      <a class="btn" href="media/cv.pdf">View CV</a>
+      <a class="tl" href="#projects">Explore projects ↓</a>
+      <a class="tl" href="https://github.com/pashamrakshithreddy" target="_blank" rel="noopener">GitHub</a>
+      <a class="tl" href="https://www.linkedin.com/in/pasham-rakshith-reddy" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+  <div class="ph portrait" data-src="media/profile/profile.jpg">Pasham Rakshith Reddy</div>
+</header>
 
-<section id="about" class="cream"><div class="wrap two"><h2 class="rev">An engineer learning to ask better questions.</h2>
-<div class="rev"><p>I study Computer Science and Engineering with a specialisation in Data Science, and I'm drawn to problems where intelligence meets the physical world.</p><p>Hackathons and project work have shaped how I build; research is where I want to go deeper.</p>
-<div class="tags"><span>Artificial Intelligence</span><span>Machine Learning</span><span>Computer Vision</span><span>NLP</span><span>Multimodal Learning</span><span>Applied AI</span></div></div></div></section>
+<section id="about" class="cream">
+  <div class="wrap two">
+    <h2 class="rev">An engineer learning to ask better questions.</h2>
+    <div class="rev">
+      <p>I study Computer Science and Engineering with a specialisation in Data Science, and I am drawn to problems where intelligence meets physical sensors, human language, and real-world workflows.</p>
+      <p>National hackathons and applied engineering projects have shaped how I build under constraints; systematic research is where I want to go deeper.</p>
+      <div class="tags">
+        <span>Computer Vision</span>
+        <span>Natural Language Processing</span>
+        <span>Multimodal Learning</span>
+        <span>Deep Learning Systems</span>
+        <span>Applied Embedded AI</span>
+      </div>
+    </div>
+  </div>
+</section>
 
-<section class="journey" id="journey"><div class="wrap" style="margin-bottom:60px"><p class="meta">My journey</p><h2>Years, places, people.</h2></div>
-<div class="jgrid"><aside class="sticky" aria-live="polite"><div class="yr" id="cy">2023</div><div class="loc" id="cl">Beginning</div><p class="meta" style="margin-top:1.2rem" id="cn">01 / 04</p></aside>
-<div class="ms" id="ms"><svg class="route" id="rt" preserveAspectRatio="none" aria-hidden="true"><path id="rb"/><path id="rp"/></svg></div></div></section>
+<section class="journey" id="journey">
+  <div class="wrap" style="margin-bottom:56px">
+    <p class="meta">My journey</p>
+    <h2>Years, places, people.</h2>
+  </div>
+  <div class="jgrid">
+    <aside class="sticky" aria-live="polite">
+      <div class="yr" id="cy">2023</div>
+      <div class="loc" id="cl">Hyderabad, India</div>
+    </aside>
+    <div class="ms" id="ms">
+      <svg class="route" id="rt" preserveAspectRatio="none" aria-hidden="true"><path id="rb"/><path id="rp"/></svg>
+    </div>
+  </div>
+</section>
 
-<section id="achievements" class="cream"><div class="wrap"><p class="meta">Recognition</p><h2 class="rev" style="margin-bottom:2rem">Achievements.</h2><div id="al"></div>
-<p class="note" style="margin-top:1.6rem">To verify against CV and certificates before publishing. Patent is filed, not granted.</p></div></section>
+<section id="achievements" class="cream">
+  <div class="wrap">
+    <p class="meta">Recognition</p>
+    <h2 class="rev" style="margin-bottom:2rem">Achievements.</h2>
+    <div id="al"></div>
+  </div>
+</section>
 
-<section class="wm" style="padding:0"><div class="wm-pin"><div class="wrap" style="padding-inline:var(--pad)"><p class="meta">Moments</p><h2 class="rev" style="margin-bottom:1.5rem">Winning moments.</h2></div><div class="hs" id="hs" role="list" aria-label="Winning moments"></div><div class="wmc"><button id="wmPrev" aria-label="Previous photos">←</button><button id="wmNext" aria-label="Next photos">→</button><button id="wmToggle" aria-pressed="false">Pause</button><span class="meta">Scrolls slowly by itself · pauses on hover or touch · swipe or use arrows to move manually</span></div></div></section>
+<section class="wm" style="padding:0">
+  <div class="wm-pin">
+    <div class="wrap" style="padding-inline:var(--pad)">
+      <p class="meta">Moments</p>
+      <h2 class="rev" style="margin-bottom:1.5rem">Winning moments.</h2>
+    </div>
+    <div class="hs" id="hs" role="list" aria-label="Winning moments"></div>
+    <div class="wmc">
+      <button id="wmPrev" type="button" aria-label="Previous winning moments">←</button>
+      <button id="wmNext" type="button" aria-label="Next winning moments">→</button>
+      <button id="wmToggle" type="button" aria-pressed="false">Pause</button>
+    </div>
+  </div>
+</section>
 
-<section id="projects"><div class="wrap"><p class="meta">Selected work</p><h2 class="rev">Projects.</h2><div id="pl"></div></div></section>
+<section id="projects">
+  <div class="wrap">
+    <p class="meta">Selected work</p>
+    <h2 class="rev">Projects &amp; Architectures.</h2>
+    <div id="pl"></div>
+  </div>
+</section>
 
-<section id="research" class="cream"><div class="wrap"><p class="meta">Research interests</p><h2 class="rev" style="margin-bottom:2rem">Where I'm headed.</h2><div id="rl"></div>
-<p style="max-width:640px;margin-top:2.4rem">I'm keen to work with faculty and research groups on these questions, through internships and collaborations.</p></div></section>
+<section id="research" class="cream">
+  <div class="wrap">
+    <p class="meta">Research interests</p>
+    <h2 class="rev" style="margin-bottom:2rem">Where I'm headed.</h2>
+    <div id="rl"></div>
+    <p style="max-width:640px;margin-top:2.2rem">I am keen to collaborate with faculty and research groups on these topics through research internships and joint projects.</p>
+  </div>
+</section>
 
-<section id="education"><div class="wrap"><p class="meta">Education</p><h2 class="rev" style="margin-bottom:2rem">Academic path.</h2>
-<div class="ach"><b>2023–2027</b><p><strong>CMR College of Engineering and Technology</strong><br>B.Tech, Computer Science and Engineering — Data Science</p></div>
-<div class="ach"><b>2024–2025</b><p><strong>IIT Ropar</strong><br>Minor in Artificial Intelligence</p></div>
-<p class="note">CGPA omitted until confirmed against latest CV.</p></div></section>
+<section id="education">
+  <div class="wrap">
+    <p class="meta">Education</p>
+    <h2 class="rev" style="margin-bottom:2rem">Academic path.</h2>
+    <div class="ach">
+      <b>2023–2027</b>
+      <p><strong>CMR College of Engineering and Technology (CMRCET)</strong> · Hyderabad, India<br>B.Tech in Computer Science (Data Science) · CGPA: 8.01 / 10.0</p>
+    </div>
+    <div class="ach">
+      <b>2024–2025</b>
+      <p><strong>IIT Ropar</strong> · Remote / Hybrid<br>Minor in Artificial Intelligence · CGPA: 8.9 / 10.0<br><span style="color:var(--grey);font-size:.94rem">Core Modules: Computer Vision, Transformer Architectures, Deep Learning, Reinforcement Learning for IoT</span></p>
+    </div>
+  </div>
+</section>
 
-<section id="skills" class="cream"><div class="wrap"><p class="meta">Skills</p><h2 class="rev" style="margin-bottom:2rem">Toolkit.</h2><div class="sk" id="sg"></div></div></section>
+<section id="skills" class="cream">
+  <div class="wrap">
+    <p class="meta">Skills</p>
+    <h2 class="rev" style="margin-bottom:2rem">Toolkit.</h2>
+    <div class="sk" id="sg"></div>
+  </div>
+</section>
 
-<section id="contact" class="cta"><p class="meta">Contact</p><h2 class="rev">Every journey begins with an idea. Let's build the next one.</h2>
-<div class="row" style="justify-content:center"><a class="btn" href="mailto:YOUR_EMAIL_HERE">Email</a><a class="tl" href="https://www.linkedin.com/in/pashamrakshithreddy/">LinkedIn</a><a class="tl" href="https://github.com/Pashamrakshithreddy">GitHub</a><a class="tl" href="media/cv.pdf">Download CV</a></div></section>
-<footer>© 2026 Pasham Rakshith Reddy</footer>
+<section id="contact" class="cta">
+  <p class="meta">Contact</p>
+  <h2 class="rev">Every journey begins with an idea. Let's build the next one.</h2>
+  <p style="color:var(--grey);margin:-1rem auto 1.6rem">Hyderabad, India · pashamrakshithreddy@gmail.com</p>
+  <div class="row" style="justify-content:center">
+    <a class="btn" href="mailto:pashamrakshithreddy@gmail.com">Email</a>
+    <a class="tl" href="https://www.linkedin.com/in/pasham-rakshith-reddy" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="tl" href="https://github.com/pashamrakshithreddy" target="_blank" rel="noopener">GitHub</a>
+    <a class="tl" href="media/cv.pdf">Download CV</a>
+  </div>
+</section>
+
+<footer>© 2026 Pasham Rakshith Reddy · Hyderabad, India</footer>
+
+<!-- Dedicated Project Detail View -->
+<div class="pd-modal" id="pmodal" role="dialog" aria-modal="true" aria-labelledby="pdTitle" hidden>
+  <div class="pd-bar">
+    <button class="pd-btn" id="pdClose" type="button">← Back to Projects</button>
+    <div class="pd-nav">
+      <span class="meta" id="pdCounter">Project 01 / 05</span>
+      <button class="pd-btn" id="pdPrev" type="button" aria-label="Previous project">← Prev</button>
+      <button class="pd-btn" id="pdNext" type="button" aria-label="Next project">Next →</button>
+    </div>
+  </div>
+  <div class="pd-body" id="pdBody"></div>
+</div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script>
-// ===== CENTRAL CONFIG — edit only here. Media under media/... =====
-const DATA={
-milestones:[
-{year:"2023",place:"CMR College of Engineering and Technology",title:"The engineering journey begins",text:"Started B.Tech in CSE (Data Science). Add what happened this year.",photos:["media/journey/2023-a.jpg"]},
-{year:"2024",place:"IIT Ropar · add location",title:"AI learning and early innovation",text:"Began the Minor in Artificial Intelligence. Add hackathons, dates and places once verified.",photos:["media/journey/2024-a.jpg","media/journey/2024-b.jpg"]},
-{year:"2025",place:"Add event locations",title:"Hackathons, projects, podiums",text:"Add verified events, e.g. IET K.K. Wagh Expo 2025, with dates and photos.",photos:["media/journey/2025-a.jpg","media/journey/2025-b.jpg"]},
-{year:"2026",place:"Add location",title:"Research-oriented work",text:"Add verified milestones, videos and new opportunities.",photos:["media/journey/2026-a.jpg"]}],
-achievements:[["Patent filed","National patent filed — 3D-to-2D Motion Conversion System (IoT sensor fusion, custom noise filtering)."],["13+","National hackathon podium finishes."],["Guinness record","Contributor through Global Agentathon."],["Runner-up","JIGNASA 2K24"],["2nd runner-up","B2B 2K24"],["3rd runner-up","IET K.K. Wagh Expo 2025"],["Top 5","IIIT Bhubaneswar National Hackathon"]],
-gallery:[["media/hackathons/photo1.jpg","Add caption"],["media/achievements/trophy1.jpg","Add caption"],["media/certificates/cert1.jpg","Add caption"],["media/winning-videos/win1.mp4","Winning-moment video","video"],["media/events/event1.jpg","Add caption"]],
-projects:[
-["PixeLR8","IMU-based 3D-to-2D motion conversion","Patent-filed system turning hand movements into text using MPU6050 data, sensor fusion and custom C++ noise filtering.","MPU6050 · Sensor fusion · C++ · Embedded · IoT","pixelr8"],
-["SHIELD AI","AI-generated content detection","Multimodal detection of AI-generated or manipulated media.","Deep Learning · Computer Vision · Multimodal","shield"],
-["HeritageLens","Digital heritage preservation with Bodhan AI","Preserves oral histories, manuscripts and regional-language knowledge; originals stay separate from transcripts, translations, OCR and narration.","indic-transcribe · translate · transliterate · ocr · speak","heritagelens"],
-["OmniTask","Intelligent autonomous assistant","Automates operating-system and business workflows through agentic task execution.","Agentic AI · Automation","omnitask"],
-["SkillExchange","Peer-to-peer skill matching","NLP-based skill discovery and recommendation on a scalable architecture.","NLP · Recommendation","skillexchange"]],
-research:[["Computer Vision","Visual understanding and recognition in real-world conditions."],["Natural Language Processing","Language technologies, including Indic languages."],["Multimodal Learning","Combining vision, text and audio."],["Deep Learning Systems","Efficient, reliable model design."],["Edge & Embedded AI","Intelligence on sensors and constrained hardware."]],
-skills:{"AI & ML":"PyTorch, TensorFlow, OpenCV, Scikit-learn, Transformers, Vision-Language Models","Programming":"Python, C++, C, JavaScript, Java, SQL","Embedded & IoT":"MPU6050, BLE5, Embedded C, SIM800L, Arduino","Cloud & Engineering":"AWS, Docker, Kubernetes, Redis, WebSockets, CI/CD, Git"}};
+// ===== CENTRAL VERIFIED CONFIG =====
+const DATA = {
+  milestones: [
+    {
+      year: "2023",
+      place: "Hyderabad, India · CMRCET",
+      title: "Foundations in Computer Science & Engineering",
+      text: "Began B.Tech in Computer Science and Engineering (Data Science) at CMR College of Engineering and Technology, Hyderabad. Focused on Python, C/C++, data structures, and early exploration of machine learning systems.",
+      photos: ["media/journey/2023-a.jpg"]
+    },
+    {
+      year: "2024",
+      place: "Hyderabad & IIT Ropar (Remote / Hybrid)",
+      title: "AI Minor & First National Hackathon Podiums",
+      text: "Enrolled in the Minor in Artificial Intelligence at IIT Ropar (September 2024), covering Computer Vision, Transformer Architectures, Deep Learning, and Reinforcement Learning for IoT. Placed Runner-Up at JIGNASA 2K24 and Second Runner-Up at B2B 2K24 while attending the Global AI Summit in Hyderabad.",
+      photos: ["media/journey/2024-a.jpg", "media/journey/2024-b.jpg"]
+    },
+    {
+      year: "2025",
+      place: "Bhubaneswar, Nashik & Global Agentathon",
+      title: "National Competitions, Patent Filing & AI Agents",
+      text: "Placed Top 5 at the IIIT Bhubaneswar National Hackathon for a real-time medical AI diagnostic tool and earned Third Runner-Up at IET K.K. Wagh Expo 2025. Contributed to the Guinness World Record-setting Global Agentathon team and advanced patent-filed embedded motion recognition (PixeLR8) alongside multimodal detection (SHIELD).",
+      photos: ["media/journey/2025-a.jpg", "media/journey/2025-b.jpg"]
+    },
+    {
+      year: "2026",
+      place: "Hyderabad, India",
+      title: "Research-Oriented AI & Multilingual Systems",
+      text: "Developing applied research across multimodal learning, Indic-language digital heritage preservation (HeritageLens), and autonomous task execution (OmniTask), with a focus on faculty collaborations and research internships.",
+      photos: ["media/journey/2026-a.jpg"]
+    }
+  ],
 
-const $=s=>document.querySelector(s),h=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.innerHTML=x;return e};
-function media(src,label,cls,vid){const p=h('div','ph '+(cls||''),'<span>Placeholder<br>'+src+'</span>');
- if(vid){p.innerHTML='<span>▶ '+label+'<br>'+src+'</span>';p.style.cursor='pointer';p.tabIndex=0;const go=()=>{const v=h('video');v.controls=true;v.playsInline=true;v.preload='none';v.src=src;p.appendChild(v);v.play().catch(()=>{})};p.onclick=go;p.onkeydown=e=>e.key==='Enter'&&go()}
- else{const i=new Image();i.loading='lazy';i.alt=label;i.onload=()=>{p.innerHTML='';p.style.border='0';p.appendChild(i)};i.src=src}return p}
-DATA.milestones.forEach((m,i)=>{const s=h('article','stop');s.dataset.y=m.year;s.dataset.p=m.place;s.dataset.i=i;
- s.innerHTML='<div class="yy">'+m.year+'</div><p class="meta">'+m.place+'</p><h3>'+m.title+'</h3><p style="max-width:520px">'+m.text+'</p><span class="note">Verify dates & location</span>';
- s.append(media(m.photos[0],m.title+' photo'));if(m.photos[1])s.append(media(m.photos[1],m.title+' photo','b'));$('#ms').append(s)});
-DATA.achievements.forEach(([a,b])=>$('#al').append(h('div','ach rev','<b>'+a+'</b><p>'+b+'</p>')));
-[0,1].forEach(k=>DATA.gallery.forEach(([s,c,v])=>{const f=h('figure');if(k){f.setAttribute('aria-hidden','true');f.className='cl'}f.append(media(s,c,'',v));f.append(h('figcaption','',c));$('#hs').append(f)}));
-DATA.projects.forEach(([n,t,d,st,dir])=>{const e=h('article','pj');e.append(media('media/projects/'+dir+'/cover.jpg',n+' screenshot'));
- e.append(h('div','rev','<p class="meta">'+t+'</p><h3>'+n+'</h3><p>'+d+'</p><p class="st">'+st+'</p><p class="note">Problem · solution · links — add when verified</p>'));$('#pl').append(e)});
-DATA.research.forEach(([t,d])=>{const b=h('button','ri','<h3>'+t+'</h3><p>'+d+'</p>');b.setAttribute('aria-expanded','false');b.onclick=()=>b.setAttribute('aria-expanded',b.classList.toggle('o'));$('#rl').append(b)});
-Object.entries(DATA.skills).forEach(([k,v])=>$('#sg').append(h('div','','<h3>'+k+'</h3><p>'+v+'</p>')));
-document.querySelectorAll('.portrait').forEach(p=>{const i=new Image();i.alt='Pasham Rakshith Reddy';i.onload=()=>{p.innerHTML='';p.style.border='0';p.appendChild(i)};i.src=p.dataset.src});
-const closeM=()=>{$('#nl').classList.remove('open');$('#mb').setAttribute('aria-expanded','false');$('#mb').textContent='Menu'};
-$('#mb').onclick=()=>{const o=$('#nl').classList.toggle('open');$('#mb').setAttribute('aria-expanded',o);$('#mb').textContent=o?'Close':'Menu'};$('#nl').onclick=closeM;addEventListener('keydown',e=>e.key==='Escape'&&closeM());addEventListener('resize',()=>innerWidth>1024&&closeM());
-// active nav
-const nl=[...document.querySelectorAll('#nl a')];
-const secs=[...document.querySelectorAll('header[id],section[id]')];function setActive(){let id=secs[0].id;const y=innerHeight*.35;secs.forEach(s=>{if(s.getBoundingClientRect().top<=y)id=s.id});if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)id='contact';nl.forEach(a=>a.classList.toggle('on',a.hash==='#'+id))}
-// progress bar + journey state
-const stops=[...document.querySelectorAll('.stop')];
-const wmTr=$('#hs');function layoutWM(){}
-function updWM(){}
-(function(){const el=wmTr,btn=$('#wmToggle'),SPEED=28;let pos=0,last=0,hold=false,vis=true,t0=0,manual=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const half=()=>{const c=el.querySelector('.cl');return c?c.offsetLeft-el.querySelector('figure').offsetLeft:0};
-const setBtn=()=>{btn.textContent=manual?'Play':'Pause';btn.setAttribute('aria-pressed',String(manual))};setBtn();
-function frame(t){const dt=Math.min(64,t-t0)/1000;t0=t;const hf=half();
- if(hf>0&&el.scrollLeft>=hf){el.scrollLeft-=hf;last=el.scrollLeft}
- if(Math.abs(el.scrollLeft-last)>2)pos=el.scrollLeft;
- if(!manual&&!hold&&vis&&!document.hidden){pos+=SPEED*dt;if(hf>0&&pos>=hf)pos-=hf;el.scrollLeft=pos;last=el.scrollLeft}else{pos=el.scrollLeft;last=pos}
- requestAnimationFrame(frame)}
-requestAnimationFrame(frame);
-const on=(e,f)=>el.addEventListener(e,f,{passive:true});let tt;
-on('mouseenter',()=>hold=true);on('mouseleave',()=>hold=false);on('focusin',()=>hold=true);on('focusout',()=>hold=false);
-on('touchstart',()=>{clearTimeout(tt);hold=true});on('touchend',()=>{tt=setTimeout(()=>hold=false,1800)});
-el.addEventListener('click',e=>{const p=e.target.closest('.ph');if(p&&p.querySelector('video')){manual=true;setBtn()}});
-new IntersectionObserver(es=>es.forEach(e=>vis=e.isIntersecting)).observe(el);
-const go=d=>{clearTimeout(tt);hold=true;const hf=half();if(d<0&&el.scrollLeft<=2&&hf)el.scrollLeft=hf;el.scrollBy({left:d*el.clientWidth*.7,behavior:'smooth'});tt=setTimeout(()=>hold=false,1500)};
-$('#wmPrev').onclick=()=>go(-1);$('#wmNext').onclick=()=>go(1);btn.onclick=()=>{manual=!manual;setBtn()};
+  achievements: [
+    ["Patent Filed", "Invented and filed a national patent (pending grant) for a 3D-to-2D Motion Conversion System integrating IoT sensor fusion with custom noise-filtering algorithms."],
+    ["70% Podium Rate", "Placed on the podium at 13+ national-level hackathons, outperforming 150+ competing teams per event on average."],
+    ["Guinness World Record", "Contributor on the record-setting team at the Global Agentathon, outperforming 600+ teams and 2,500+ international developers in collaborative AI agent engineering."],
+    ["Runner-Up", "JIGNASA 2K24 — National-level innovation challenge for a custom hardware-software AI solution."],
+    ["2nd Runner-Up", "B2B 2K24 — National innovation and entrepreneurship competition."],
+    ["3rd Runner-Up", "IET K.K. Wagh Expo 2025 — National engineering and technology expo."],
+    ["Top 5", "IIIT Bhubaneswar National Hackathon — Recognized for a real-time AI diagnostic tool for medical data processing."]
+  ],
+
+  gallery: [
+    ["media/events/event1.jpg", "Team PixeLR8 at EPITOME'25 Hackathon, GRIET"],
+    ["media/hackathons/photo1.jpg", "Hackathon recognition ceremony with team and faculty"],
+    ["media/achievements/trophy1.jpg", "Project demonstration at Stall No. 32"],
+    ["media/winning-videos/win1.mp4", "Hackathon stage demonstration highlight", "video"],
+    ["media/certificates/cert1.jpg", "Presenting problem statement during team pitch"],
+    ["media/events/event2.jpg", "Project pitch presentation on stage"],
+    ["media/events/event3.jpg", "Team discussion and mentoring on the hackathon floor"]
+  ],
+
+  projects: [
+    {
+      id: "pixelr8",
+      num: "01",
+      name: "PixeLR8",
+      subtitle: "3D-to-2D Motion Conversion System",
+      status: "Patent Filed (Pending Grant) · Implemented Pipeline (per CV)",
+      shortDesc: "A patent-filed system that converts physical hand movements into text using MPU6050 sensor data, sensor fusion, and custom C++ noise filtering.",
+      stack: ["MPU6050", "Embedded C", "C++", "Sensor Fusion", "BLE 5.0", "Python", "IoT"],
+      media: {
+        src: "media/events/event1.jpg",
+        caption: "Team PixeLR8 at EPITOME'25 Hackathon, Gokaraju Rangaraju Institute of Engineering and Technology."
+      },
+      previewFlow: [
+        "Physical Movement",
+        "MPU6050",
+        "Microcontroller",
+        "C++ Noise Filter",
+        "Sensor Fusion",
+        "Gesture Recognition",
+        "Text Output"
+      ],
+      overview: "PixeLR8 is an embedded AI and signal-processing system that captures 3D hand motion through inertial sensing and translates strokes into 2D character trajectories and readable text.",
+      problem: "Conventional stylus and touch input methods depend on dedicated writing surfaces or cameras. Raw inertial measurement unit (IMU) readings suffer from high-frequency vibration, sensor drift, and orientation noise that degrade handwriting recognition.",
+      motivation: "Enable surface-independent, portable handwriting capture using compact inertial hardware while preserving high signal-to-noise quality on constrained embedded electronics.",
+      solution: "Combine an MPU6050 6-axis accelerometer and gyroscope with a custom C++ digital signal noise-filtering pipeline, 3D-to-2D motion conversion, and BLE 5.0 communication to deliver clean stroke sequences for gesture-to-text recognition.",
+      howItWorks: [
+        "Physical hand movement is performed across a surface or in motion.",
+        "The MPU6050 sensor captures multi-axis acceleration and angular velocity readings.",
+        "An interfaced microcontroller acquires raw IMU streams via Embedded C firmware.",
+        "A custom C++ digital signal noise-filtering stage suppresses high-frequency sensor artifacts.",
+        "The 3D-to-2D sensor fusion algorithm maps spatial inertial motion onto a planar trajectory.",
+        "Gesture recognition interprets the filtered 2D motion pattern into character predictions.",
+        "Decoded text is transmitted over BLE 5.0 / IoT communication to the host text output interface."
+      ],
+      architecture: {
+        label: "Implemented Hardware-to-Text Pipeline (per CV; microcontroller model & classifier details omitted where not published)",
+        layers: [
+          {
+            title: "1. Sensing & Acquisition Layer",
+            nodes: [
+              { title: "Physical Hand Movement", desc: "Tactile strokes in 3D space" },
+              { title: "MPU6050 IMU", desc: "Accelerometer & gyroscope acquisition" },
+              { title: "Microcontroller", desc: "Embedded C interfacing (model not specified in CV)" }
+            ]
+          },
+          {
+            title: "2. On-Device / Embedded Processing Layer",
+            nodes: [
+              { title: "Signal Processing & Filtering", desc: "Custom C++ high-frequency noise suppression" },
+              { title: "3D-to-2D Sensor Fusion", desc: "Planar motion trajectory conversion" }
+            ]
+          },
+          {
+            title: "3. Communication & Recognition Layer",
+            nodes: [
+              { title: "IoT Transport", desc: "BLE 5.0 data streaming" },
+              { title: "Gesture Recognition", desc: "Python motion-to-text decoding" },
+              { title: "Text Output", desc: "Recognized character stream" }
+            ]
+          }
+        ]
+      },
+      implementation: "Firmware handles real-time MPU6050 polling in Embedded C paired with custom C++ digital signal filtering to attenuate high-frequency interference before sensor fusion and BLE 5.0 transmission to the Python recognition pipeline.",
+      results: [
+        "98.5% handwriting recognition accuracy across 5 distinct tactile surfaces in controlled trials (per CV).",
+        "40% reduction in high-frequency sensor interference via the custom C++ noise-filtering pipeline (per CV).",
+        "National patent filed (pending grant) for the 3D-to-2D Motion Conversion System."
+      ],
+      limitations: [
+        "Reported accuracy was measured in controlled trials across 5 tactile surfaces; broader multi-user, continuous long-form writing, and uncontrolled surface tests are still needed.",
+        "Public summary omits specific microcontroller part numbers and internal classification model details."
+      ],
+      future: [
+        "Expand evaluation across larger user cohorts and continuous cursive/word-level writing.",
+        "Optimize power consumption and on-chip inference latency for wearable form factors."
+      ],
+      linksNote: "Project-specific source repository is private/pending patent publication; general code profile is available on GitHub."
+    },
+
+    {
+      id: "shield",
+      num: "02",
+      name: "SHIELD AI",
+      subtitle: "AI-Generated Content Detection",
+      status: "Implemented Inference Pipeline (per CV) · Proposed Explanation UI",
+      shortDesc: "A multimodal deep learning pipeline combining vision-language feature extraction with classifier ensembles to identify AI-generated and manipulated media.",
+      stack: ["Python", "PyTorch", "FastAPI", "Vision-Language Models", "Classifier Ensembles"],
+      media: null,
+      previewFlow: [
+        "Media Input",
+        "Validation & Preprocessing",
+        "Vision-Language Features",
+        "Classifier Ensemble",
+        "Confidence & Explanation"
+      ],
+      overview: "SHIELD AI evaluates uploaded text, images, and documents to detect synthetic or manipulated content using multimodal representation learning and fast API inference.",
+      problem: "Modern generative models produce synthetic images, text, and forged documents that closely resemble authentic media, creating verification challenges for educators, journalists, and digital platforms.",
+      motivation: "Provide a low-latency, multimodal screening service capable of flagging subtle generative artifacts across multiple media types rather than relying on single-modality heuristics.",
+      solution: "Combine vision-language feature extraction in PyTorch with trained classifier ensembles served behind a parallel FastAPI inference endpoint that returns classification labels and confidence scores.",
+      howItWorks: [
+        "The user submits an image, text passage, or document through the upload interface.",
+        "FastAPI performs backend file validation, type checks, and modality-specific preprocessing.",
+        "Vision-language feature extraction encodes visual and textual patterns into joint embeddings.",
+        "An ensemble of trained classifiers evaluates subtle synthetic vs. authentic artifacts.",
+        "Parallel inference computes class probabilities and a confidence score in under 150 ms.",
+        "The interface presents the predicted classification, confidence score, and interpretation context."
+      ],
+      architecture: {
+        label: "Implemented FastAPI / PyTorch Detection Pipeline (per CV) with Proposed Explanation Presentation Layer",
+        layers: [
+          {
+            title: "1. Input & API Validation Layer",
+            nodes: [
+              { title: "User Media Upload", desc: "Text, image, or document input" },
+              { title: "FastAPI Backend", desc: "Schema validation & preprocessing" }
+            ]
+          },
+          {
+            title: "2. Multimodal AI Layer (Implemented per CV)",
+            nodes: [
+              { title: "Vision-Language Extractor", desc: "PyTorch multimodal feature representations" },
+              { title: "Classifier Ensemble", desc: "Synthetic vs. authentic artifact scoring" }
+            ]
+          },
+          {
+            title: "3. Output & Explanation Layer (Proposed UI Detail)",
+            nodes: [
+              { title: "Classification & Confidence", desc: "Parallel scoring (<150 ms API)" },
+              { title: "Result Presentation", desc: "Confidence indicator & caveats" }
+            ]
+          }
+        ]
+      },
+      implementation: "Built in Python and PyTorch using vision-language feature extractors paired with classifier ensembles, exposed through a parallelized FastAPI inference service designed for low-latency evaluation.",
+      results: [
+        "94.2% precision on a curated dataset of synthetic vs. authentic media (per CV).",
+        "Sub-150 ms parallel inference API latency for feature extraction and confidence scoring (per CV)."
+      ],
+      limitations: [
+        "Recall, F1 score, dataset size, and generator-by-generator breakdowns are not specified in the CV summary and are intentionally not extrapolated.",
+        "Generative model artifacts shift rapidly across newer architectures; confidence scores serve as probabilistic screening signals rather than definitive proof."
+      ],
+      future: [
+        "Publish full cross-generator evaluation benchmarks (precision, recall, calibration) on standardized datasets.",
+        "Add modality-specific interpretability cues highlighting regions or signals driving model confidence."
+      ],
+      linksNote: "Project-specific repository link pending verification; see GitHub profile for public work."
+    },
+
+    {
+      id: "heritagelens",
+      num: "03",
+      name: "HeritageLens",
+      subtitle: "Digital Heritage Preservation",
+      status: "Proposed System Architecture · Bodhan AI Services",
+      shortDesc: "Preserves oral histories, manuscripts, photographs, folk songs, and regional cultural knowledge while keeping original media untouched and separate from derived Bodhan AI outputs.",
+      stack: ["React", "FastAPI", "indic-transcribe", "indic-translate", "indic-transliterate", "indic-ocr", "indic-speak"],
+      media: null,
+      previewFlow: [
+        "User Upload",
+        "React + FastAPI",
+        "Immutable Original Storage",
+        "Media-Routed Bodhan AI",
+        "Separate Derived Outputs"
+      ],
+      overview: "HeritageLens is a cultural preservation architecture designed to safeguard regional oral histories, folk traditions, artwork, and historical manuscripts across Indian languages without altering source artifacts.",
+      problem: "Oral histories, folk songs, and physical manuscripts—such as Telangana Bathukamma traditions and Telugu oral histories, Tamil manuscripts and folk literature from Tamil Nadu, and Gond art and tribal knowledge from Madhya Pradesh—risk deterioration or loss of context when left unarchived or overwritten by automated edits.",
+      motivation: "Ensure communities, researchers, and archivists can digitize and make multilingual heritage accessible while strictly preserving raw, unaltered primary records.",
+      solution: "Design an archive architecture where original uploads are stored immutably in private storage, and Bodhan AI services are routed strictly by media type to produce separate, provenance-linked derived outputs.",
+      howItWorks: [
+        "An archivist or contributor uploads an audio recording, manuscript scan, photograph, or text record via the React frontend.",
+        "The FastAPI backend authenticates the session, records provenance metadata, and commits the original file unchanged to private storage and the database.",
+        "Processing routes strictly by media modality—no single service is forced across incompatible media types.",
+        "Audio recordings (oral histories, Bathukamma folk songs) pass through indic-transcribe to generate regional-language transcripts.",
+        "Scanned manuscripts and photographed documents (such as Tamil manuscripts) pass through indic-ocr to extract readable text.",
+        "Extracted or transcribed text is optionally processed by indic-translate (cross-language translation), indic-transliterate (script conversion preserving pronunciation), and indic-speak (synthesized spoken narration).",
+        "All derived artifacts are stored in separate records linked back to the immutable original item in the digital archive."
+      ],
+      architecture: {
+        label: "Proposed System Architecture (Media-Routed Processing & Immutable Original Storage)",
+        layers: [
+          {
+            title: "1. Client, Auth & Immutable Archive Layer",
+            nodes: [
+              { title: "User Upload", desc: "Audio, manuscripts, photos (Telangana, Tamil Nadu, MP)" },
+              { title: "React Frontend", desc: "Submission & archive browsing" },
+              { title: "FastAPI + Auth", desc: "Validation & access control" },
+              { title: "Private Storage & DB", desc: "Original asset preserved unchanged" }
+            ]
+          }
+        ],
+        splitTitle: "2. Modality-Specific Bodhan AI Processing Layer",
+        splitPaths: [
+          {
+            title: "Audio Path · indic-transcribe",
+            desc: "Spoken Telugu oral histories & Bathukamma folk songs → regional transcripts (audio inputs only)."
+          },
+          {
+            title: "Manuscript / Image Path · indic-ocr",
+            desc: "Scanned Tamil manuscripts & document photos → extracted text (image/document inputs only)."
+          },
+          {
+            title: "Text Enrichment · translate / transliterate / speak",
+            desc: "Transcribed or OCR text → cross-language translation, script transliteration, and spoken narration."
+          }
+        ],
+        footerLayer: {
+          title: "3. Derived Outputs & Archive Layer",
+          nodes: [
+            { title: "Separate Derived Outputs", desc: "Transcripts, OCR text, translations, audio narration stored separately" },
+            { title: "Digital Archive", desc: "Searchable heritage catalog with original provenance intact" }
+          ]
+        }
+      },
+      implementation: "Architecture separates upload ingestion, authentication, and private immutable storage from asynchronous Bodhan AI service adapters so each derived output retains clear attribution and never mutates the source media.",
+      results: [
+        "No fabricated accuracy or benchmark figures are claimed; this entry documents the proposed preservation workflow and Bodhan AI service separation."
+      ],
+      limitations: [
+        "OCR and speech-transcription quality vary with recording noise, dialectal variation, manuscript degradation, and handwriting styles.",
+        "Automated translations and narrations cannot replace community elders and cultural scholars for contextual verification (such as Gond tribal knowledge nuances)."
+      ],
+      future: [
+        "Add community review workflows allowing native speakers to verify and annotate transcripts and translations.",
+        "Support structured metadata schemas for regional provenance, consent, and attribution."
+      ],
+      linksNote: "Architecture documentation and prototype planning; public repository link pending release."
+    },
+
+    {
+      id: "omnitask",
+      num: "04",
+      name: "OmniTask",
+      subtitle: "Intelligent Autonomous Assistant",
+      status: "Implemented Local & Voice Hooks (per CV) · Proposed Approval UI",
+      shortDesc: "An autonomous multi-modal assistant combining LLM reasoning, local OS execution hooks, WebSockets, and Twilio telephony to automate workflows and business calls.",
+      stack: ["Python", "LLM Agents", "PyAutoGUI", "WebSockets", "Twilio API"],
+      media: null,
+      previewFlow: [
+        "NL / Voice Input",
+        "Backend Orchestrator",
+        "LLM Planner",
+        "Approval Gate",
+        "Tool Execution",
+        "Task History"
+      ],
+      overview: "OmniTask reduces repetitive manual computer and business communication tasks by translating natural-language and voice requests into structured, executable workflows.",
+      problem: "Routine operational workflows—parsing documents, scheduling calendar events, qualifying incoming client phone calls, and updating CRM pipelines—require repetitive manual switching across desktop apps and telephony tools.",
+      motivation: "Build an agentic assistant that bridges reasoning with real local OS automation and real-time voice communication while maintaining explicit guardrails around sensitive actions.",
+      solution: "Pair an LLM planning loop with Python local execution hooks (PyAutoGUI, document parsing, calendar scheduling), real-time WebSockets, and Twilio API telephony, gated by explicit approval controls for high-impact steps.",
+      howItWorks: [
+        "A user issues a natural-language command or an incoming client call arrives via Twilio API.",
+        "The request enters the Python backend over WebSockets or the telephony webhook.",
+        "The LLM reasoning and planning module interprets intent and breaks the request into ordered tool calls.",
+        "The orchestrator selects the appropriate capability (local OS automation via PyAutoGUI, document parser, calendar hook, or CRM sync).",
+        "Sensitive or irreversible actions pass through an approval check before execution (proposed safety gate).",
+        "Approved actions execute locally or over voice/CRM hooks with sub-2-second response loops, recording results and task history."
+      ],
+      architecture: {
+        label: "Implemented Execution & Twilio Voice Hooks (per CV) + Proposed Governance & History UI",
+        layers: [
+          {
+            title: "1. Input & Interface Layer",
+            nodes: [
+              { title: "Natural-Language Input", desc: "Frontend command interface (Proposed UI)" },
+              { title: "Voice / Telephony Input", desc: "Twilio API client calls (Implemented per CV)" }
+            ]
+          },
+          {
+            title: "2. Orchestration & Reasoning Layer",
+            nodes: [
+              { title: "Python / WebSockets Backend", desc: "Real-time session & hook routing" },
+              { title: "LLM Planner & Tool Selector", desc: "Request parsing & workflow steps" }
+            ]
+          },
+          {
+            title: "3. Safety, Execution & Audit Layer",
+            nodes: [
+              { title: "Approval Gate", desc: "Confirmation for sensitive actions (Proposed)" },
+              { title: "Local & CRM Hooks", desc: "PyAutoGUI, doc parsing, calendar, CRM sync (Implemented per CV)" },
+              { title: "Results & History", desc: "Execution status & task log (Proposed UI)" }
+            ]
+          }
+        ]
+      },
+      implementation: "Implemented in Python with LLM agent planning, PyAutoGUI desktop workflow hooks, real-time WebSocket communication, and Twilio API voice call handling to qualify leads and synchronize CRM updates.",
+      results: [
+        "Sub-2-second response loops achieved for local document-parsing, scheduling, and OS task automations (per CV).",
+        "End-to-end incoming call handling and lead qualification integrated with Twilio API and CRM hooks (per CV)."
+      ],
+      limitations: [
+        "GUI automation via PyAutoGUI is sensitive to screen resolution and layout changes compared with native application APIs.",
+        "Formal multi-user permissioning and an interactive approval/audit dashboard are proposed enhancements beyond the core CV execution hooks."
+      ],
+      future: [
+        "Add fine-grained role-based approval policies and rollback snapshots for sensitive OS or CRM mutations.",
+        "Prefer structured native APIs over coordinate-based GUI automation wherever supported."
+      ],
+      linksNote: "Repository details pending verification; see GitHub profile for public projects."
+    },
+
+    {
+      id: "skillexchange",
+      num: "05",
+      name: "SkillExchange",
+      subtitle: "Intelligent Peer-to-Peer Skill Discovery Platform",
+      status: "Implemented & Deployed Architecture (per CV)",
+      shortDesc: "An NLP-based peer-matching platform connecting learners who offer and seek complementary skills—such as pairing a Python mentor seeking UI/UX with a UI/UX mentor seeking Python.",
+      stack: ["Django", "React", "IBM Watson NLP", "AWS EC2", "Redis"],
+      media: null,
+      previewFlow: [
+        "User Profiles",
+        "Skill Extraction",
+        "IBM Watson NLP",
+        "Matching & Ranking",
+        "Peer Connections"
+      ],
+      overview: "SkillExchange enables peer-to-peer learning by discovering reciprocal skill matches between people who want to teach what they know and learn what they lack.",
+      problem: "Traditional learning directories rely on rigid keyword tags and one-way listings, making it slow and difficult for learners—such as a student offering Python who wants UI/UX and another offering UI/UX who wants Python—to find reciprocal partners.",
+      motivation: "Automate semantic skill matching at low latency and low cloud cost so learners can discover relevant peers immediately.",
+      solution: "Extract skills offered and wanted from user profiles in Django, score semantic similarity using IBM Watson NLP, rank reciprocal matches with Redis caching on AWS EC2 auto-scaling, and enable direct connection requests in React.",
+      howItWorks: [
+        "Users create profiles in the React frontend listing skills they can teach and skills they want to learn.",
+        "The Django backend extracts and normalizes offered and wanted skill descriptions.",
+        "IBM Watson NLP computes semantic similarity across complementary skill pairs rather than exact string matches.",
+        "The distributed matching engine ranks reciprocal peer recommendations and caches frequent queries in Redis.",
+        "Users review ranked matches, send connection requests, and collaborate on peer learning exchanges."
+      ],
+      architecture: {
+        label: "Implemented & Deployed AWS / Django / NLP Architecture (per CV)",
+        layers: [
+          {
+            title: "1. Client & Profile Layer",
+            nodes: [
+              { title: "React Frontend", desc: "Profiles, discovery feed & connection requests" },
+              { title: "Skills Offered & Wanted", desc: "e.g., Python ↔ UI/UX reciprocal intent" }
+            ]
+          },
+          {
+            title: "2. Backend & NLP Matching Layer",
+            nodes: [
+              { title: "Django Backend", desc: "Skill extraction & request orchestration" },
+              { title: "IBM Watson NLP", desc: "Semantic similarity scoring" },
+              { title: "Matching & Ranking Engine", desc: "Reciprocal compatibility scoring" }
+            ]
+          },
+          {
+            title: "3. Cloud Scaling & Collaboration Layer",
+            nodes: [
+              { title: "AWS EC2 + Redis Cache", desc: "Auto-scaling & low-latency caching" },
+              { title: "Peer Collaboration", desc: "Connection acceptance & exchange" }
+            ]
+          }
+        ]
+      },
+      implementation: "Built with a React frontend and Django backend powered by IBM Watson NLP similarity scoring, deployed on AWS EC2 auto-scaling groups with Redis caching for fast peer recommendation queries.",
+      results: [
+        "Reduced matching latency from 8 minutes to 45 seconds — a 90% speedup (per CV).",
+        "Scaled on AWS EC2 with Redis caching to support 1,500+ users and 15,000+ daily requests at 99.9% uptime (per CV).",
+        "Cut monthly cloud deployment costs by 35% through infrastructure and caching optimization (per CV)."
+      ],
+      limitations: [
+        "Match relevance depends on accurate, up-to-date self-reported skill profiles.",
+        "Cold-start profiles with sparse descriptions or highly niche topics yield weaker similarity signals."
+      ],
+      future: [
+        "Incorporate post-session feedback loops and skill proficiency verification into recommendation ranking.",
+        "Add structured scheduling and shared curriculum templates for peer mentoring pairs."
+      ],
+      linksNote: "Deployment and repository links are being consolidated; see GitHub profile for public work."
+    }
+  ],
+
+  research: [
+    ["Computer Vision", "Visual understanding, manipulation detection, and recognition under real-world conditions."],
+    ["Natural Language Processing", "Semantic matching and language technologies, including Indic-language digital preservation."],
+    ["Multimodal Learning", "Combining vision, text, audio, and sensor streams for reliable reasoning."],
+    ["Deep Learning Systems", "Low-latency, well-calibrated model inference and ensemble design."],
+    ["Applied Edge & Embedded AI", "Noise-resilient intelligence on IMUs, microcontrollers, and constrained hardware."]
+  ],
+
+  skills: {
+    "AI & Machine Learning": "PyTorch, TensorFlow, OpenCV, Scikit-learn, Transformers, Vision-Language Models, NLP Pipelines, IBM Watson NLP",
+    "Programming": "Python (Expert), C++, C, JavaScript (ES6+), Java, SQL (PostgreSQL, MySQL), Shell Scripting",
+    "Embedded & IoT AI": "MPU6050 Sensors, BLE 5.0 Protocols, Embedded C, Microcontroller Interfacing, SIM800L, Arduino",
+    "Systems & Cloud": "FastAPI, Django, React, AWS (EC2, S3, RDS, Lambda), Docker, Kubernetes, Redis Caching, WebSockets, Twilio API, CI/CD, Git"
+  }
+};
+
+const $ = s => document.querySelector(s);
+const h = (t, c, x) => {
+  const e = document.createElement(t);
+  if (c) e.className = c;
+  if (x !== undefined) e.innerHTML = x;
+  return e;
+};
+
+function fitFrame(p, w, ht) {
+  if (!w || !ht) return;
+  p.style.setProperty('--ar', (w / ht).toFixed(4));
+  p.style.aspectRatio = w + ' / ' + ht;
+}
+
+function media(src, label, cls, vid) {
+  const p = h('div', 'ph ' + (cls || ''), '<span>' + label + '</span>');
+  if (vid) {
+    const v = h('video');
+    v.controls = true;
+    v.playsInline = true;
+    v.muted = true;
+    v.loop = true;
+    v.autoplay = true;
+    v.preload = 'auto';
+    v.setAttribute('aria-label', label);
+    v.onloadedmetadata = () => {
+      fitFrame(p, v.videoWidth, v.videoHeight);
+      const sp = p.querySelector('span');
+      if (sp) sp.remove();
+      p.classList.add('ok');
+      v.play().catch(() => {});
+    };
+    v.onerror = () => v.remove();
+    v.src = src;
+    p.appendChild(v);
+  } else {
+    const i = new Image();
+    i.alt = label;
+    i.onload = () => {
+      fitFrame(p, i.naturalWidth, i.naturalHeight);
+      p.innerHTML = '';
+      p.classList.add('ok');
+      p.appendChild(i);
+      if (window.ScrollTrigger) ScrollTrigger.refresh();
+    };
+    i.src = src;
+  }
+  return p;
+}
+
+// Render Journey milestones
+DATA.milestones.forEach((m, i) => {
+  const s = h('article', 'stop' + (m.photos.length === 1 ? ' one' : ''));
+  s.dataset.y = m.year;
+  s.dataset.p = m.place;
+  s.dataset.i = i;
+  s.append(h('div', 'stop-copy',
+    '<div class="yy">' + m.year + '</div>' +
+    '<p class="meta">' + m.place + '</p>' +
+    '<h3>' + m.title + '</h3>' +
+    '<p style="max-width:540px">' + m.text + '</p>'
+  ));
+  const sm = h('div', 'stop-media' + (m.photos.length > 1 ? ' pair' : ''));
+  m.photos.forEach(ph => sm.append(media(ph, m.title + ' — ' + m.year)));
+  s.append(sm);
+  $('#ms').append(s);
+});
+
+// Render Achievements
+DATA.achievements.forEach(([a, b]) => {
+  $('#al').append(h('div', 'ach rev', '<b>' + a + '</b><p>' + b + '</p>'));
+});
+
+// Render Winning Moments gallery (duplicate once for seamless continuous loop)
+[0, 1].forEach(k => DATA.gallery.forEach(([s, c, v]) => {
+  const f = h('figure');
+  if (k) {
+    f.setAttribute('aria-hidden', 'true');
+    f.className = 'cl';
+  } else {
+    f.setAttribute('role', 'listitem');
+  }
+  f.append(media(s, c, '', v));
+  f.append(h('figcaption', '', c));
+  $('#hs').append(f);
+}));
+
+// Render Projects list (real photo or restrained HTML/CSS architecture preview)
+function renderProjectPreview(pj) {
+  const vis = h('div', 'pj-vis');
+  if (pj.media) {
+    vis.append(media(pj.media.src, pj.name + ' demonstration'));
+    vis.append(h('span', 'pj-cap', pj.media.caption));
+    return vis;
+  }
+  const card = h('div', 'arch-card');
+  card.append(h('div', 'arch-card-head',
+    '<span class="meta">Architecture Overview</span>' +
+    '<span class="badge">' + (pj.status.includes('Proposed System') ? 'Proposed Architecture' : 'System Pipeline') + '</span>'
+  ));
+  const flow = h('div', 'arch-flow');
+  pj.previewFlow.forEach((step, idx) => {
+    if (idx > 0) flow.append(h('span', 'arch-arrow', '→'));
+    flow.append(h('span', 'arch-node', step));
+  });
+  card.append(flow);
+  const layers = h('div', 'arch-layers');
+  pj.architecture.layers.slice(0, 2).forEach(l => {
+    layers.append(h('div', 'arch-mini',
+      '<b>' + l.title.replace(/^\d+\.\s*/, '') + '</b>' +
+      '<span>' + l.nodes.map(n => n.title).join(' · ') + '</span>'
+    ));
+  });
+  card.append(layers);
+  vis.append(card);
+  return vis;
+}
+
+DATA.projects.forEach((pj, idx) => {
+  const art = h('article', 'pj');
+  art.id = 'card-' + pj.id;
+  art.append(renderProjectPreview(pj));
+
+  const body = h('div', 'rev');
+  body.innerHTML =
+    '<div class="pj-num"><span>Project ' + pj.num + '</span><span class="badge">' + pj.status + '</span></div>' +
+    '<p class="meta">' + pj.subtitle + '</p>' +
+    '<h3>' + pj.name + '</h3>' +
+    '<p>' + pj.shortDesc + '</p>' +
+    '<p class="st">' + pj.stack.join(' · ') + '</p>';
+
+  const btn = h('button', 'btn ghost', 'Architecture &amp; Case Study →');
+  btn.type = 'button';
+  btn.onclick = () => openProject(idx, btn);
+  body.append(btn);
+  art.append(body);
+  $('#pl').append(art);
+});
+
+// Project Detail Modal / Case Study View
+let curProj = -1, lastTrigger = null;
+function buildDiagram(arch) {
+  const wrap = h('div', 'diag');
+  wrap.append(h('div', 'diag-cap',
+    '<span class="meta">System Architecture Diagram</span>' +
+    '<span class="badge">' + arch.label + '</span>'
+  ));
+  const layers = h('div', 'diag-layers');
+  arch.layers.forEach((layer, lIdx) => {
+    if (lIdx > 0) layers.append(h('div', 'diag-down', '↓'));
+    const box = h('div', 'diag-layer');
+    box.append(h('div', 'diag-layer-t', layer.title));
+    const nodes = h('div', 'diag-nodes');
+    layer.nodes.forEach((n, nIdx) => {
+      if (nIdx > 0) nodes.append(h('span', 'diag-arr', '→'));
+      nodes.append(h('div', 'diag-box', '<strong>' + n.title + '</strong><small>' + n.desc + '</small>'));
+    });
+    box.append(nodes);
+    layers.append(box);
+  });
+
+  if (arch.splitPaths) {
+    layers.append(h('div', 'diag-down', '↓'));
+    const sBox = h('div', 'diag-layer');
+    sBox.append(h('div', 'diag-layer-t', arch.splitTitle));
+    const sg = h('div', 'diag-split');
+    arch.splitPaths.forEach(sp => {
+      sg.append(h('div', 'diag-path', '<strong>' + sp.title + '</strong><small>' + sp.desc + '</small>'));
+    });
+    sBox.append(sg);
+    layers.append(sBox);
+  }
+
+  if (arch.footerLayer) {
+    layers.append(h('div', 'diag-down', '↓'));
+    const fBox = h('div', 'diag-layer');
+    fBox.append(h('div', 'diag-layer-t', arch.footerLayer.title));
+    const nodes = h('div', 'diag-nodes');
+    arch.footerLayer.nodes.forEach((n, nIdx) => {
+      if (nIdx > 0) nodes.append(h('span', 'diag-arr', '→'));
+      nodes.append(h('div', 'diag-box', '<strong>' + n.title + '</strong><small>' + n.desc + '</small>'));
+    });
+    fBox.append(nodes);
+    layers.append(fBox);
+  }
+  wrap.append(layers);
+  return wrap;
+}
+
+function openProject(idx, trigger, skipHash) {
+  const pj = DATA.projects[idx];
+  if (!pj) return;
+  curProj = idx;
+  if (trigger) lastTrigger = trigger;
+  $('#pdCounter').textContent = 'Project ' + pj.num + ' / 0' + DATA.projects.length;
+
+  const body = $('#pdBody');
+  body.innerHTML = '';
+
+  // Header
+  const head = h('div', 'pd-head');
+  head.innerHTML =
+    '<div class="pj-num"><span>Project ' + pj.num + '</span><span class="badge">' + pj.status + '</span></div>' +
+    '<h2 id="pdTitle">' + pj.name + '</h2>' +
+    '<p class="pd-sub">' + pj.subtitle + '</p>' +
+    '<div class="pd-pills">' + pj.stack.map(t => '<span>' + t + '</span>').join('') + '</div>';
+  body.append(head);
+
+  // 1. Project overview
+  body.append(h('section', 'pd-sec', '<h3>1. Project Overview</h3><p>' + pj.overview + '</p>'));
+
+  // 2 & 3. Problem statement & Motivation
+  const pm = h('section', 'pd-sec');
+  const pmGrid = h('div', 'pd-grid');
+  pmGrid.innerHTML =
+    '<div><h3>2. Problem Statement</h3><p>' + pj.problem + '</p></div>' +
+    '<div><h3>3. Motivation &amp; Objectives</h3><p>' + pj.motivation + '</p></div>';
+  pm.append(pmGrid);
+  body.append(pm);
+
+  // 4. Proposed solution
+  body.append(h('section', 'pd-sec', '<h3>4. Proposed Solution</h3><p>' + pj.solution + '</p>'));
+
+  // 5. How the system works
+  const how = h('section', 'pd-sec', '<h3>5. How the System Works</h3>');
+  const steps = h('ol', 'pd-steps');
+  pj.howItWorks.forEach((step, sIdx) => {
+    steps.append(h('li', '', '<b>0' + (sIdx + 1) + '</b><span>' + step + '</span>'));
+  });
+  how.append(steps);
+  body.append(how);
+
+  // 6. System architecture diagram
+  const archSec = h('section', 'pd-sec', '<h3>6. System Architecture Diagram</h3>');
+  archSec.append(buildDiagram(pj.architecture));
+  body.append(archSec);
+
+  // 7 & 8. Technology stack & Implementation details
+  const ti = h('section', 'pd-sec');
+  const tiGrid = h('div', 'pd-grid');
+  tiGrid.innerHTML =
+    '<div><h3>7. Technology Stack</h3><div class="pd-pills">' + pj.stack.map(t => '<span>' + t + '</span>').join('') + '</div></div>' +
+    '<div><h3>8. Implementation Details</h3><p>' + pj.implementation + '</p></div>';
+  ti.append(tiGrid);
+  body.append(ti);
+
+  // 9. Screenshots & demonstrations
+  const shot = h('section', 'pd-sec', '<h3>9. Screenshots &amp; Demonstrations</h3>');
+  if (pj.media) {
+    shot.append(h('div', 'pd-media', '<img src="' + pj.media.src + '" alt="' + pj.media.caption + '"><p class="pj-cap" style="margin-top:8px">' + pj.media.caption + '</p>'));
+  } else {
+    shot.append(h('p', 'pd-note', 'No application screenshot or hardware photograph is currently attached for ' + pj.name + '; the system architecture diagram above illustrates the verified pipeline without synthetic mockups.'));
+  }
+  body.append(shot);
+
+  // 10 & 11. Results, limitations & Future improvements
+  const rl = h('section', 'pd-sec');
+  const rlGrid = h('div', 'pd-grid');
+  rlGrid.innerHTML =
+    '<div><h3>10. Results &amp; Limitations</h3><p class="meta" style="margin-bottom:6px">Verified Results</p><ul class="pd-list">' +
+      pj.results.map(r => '<li>' + r + '</li>').join('') +
+    '</ul><p class="meta" style="margin:14px 0 6px">Limitations</p><ul class="pd-list">' +
+      pj.limitations.map(l => '<li>' + l + '</li>').join('') +
+    '</ul></div>' +
+    '<div><h3>11. Future Improvements</h3><ul class="pd-list">' +
+      pj.future.map(f => '<li>' + f + '</li>').join('') +
+    '</ul></div>';
+  rl.append(rlGrid);
+  body.append(rl);
+
+  // 12. Links
+  body.append(h('section', 'pd-sec',
+    '<h3>12. Repository &amp; Links</h3>' +
+    '<p>' + pj.linksNote + '</p>' +
+    '<div class="row" style="margin-top:1rem">' +
+      '<a class="btn" href="https://github.com/pashamrakshithreddy" target="_blank" rel="noopener">GitHub Profile</a>' +
+      '<a class="tl" href="media/cv.pdf">View Resume (PDF)</a>' +
+    '</div>'
+  ));
+
+  const m = $('#pmodal');
+  m.hidden = false;
+  m.classList.add('open');
+  m.scrollTop = 0;
+  document.body.style.overflow = 'hidden';
+  if (!skipHash) history.replaceState(null, '', '#project-' + pj.id);
+  $('#pdClose').focus();
+}
+
+function closeProject(skipHash) {
+  const m = $('#pmodal');
+  if (!m.classList.contains('open')) return;
+  m.classList.remove('open');
+  m.hidden = true;
+  document.body.style.overflow = '';
+  if (!skipHash && location.hash.startsWith('#project-')) {
+    history.replaceState(null, '', '#projects');
+  }
+  if (lastTrigger && typeof lastTrigger.focus === 'function') lastTrigger.focus();
+}
+
+$('#pdClose').onclick = () => closeProject();
+$('#pdPrev').onclick = () => openProject((curProj - 1 + DATA.projects.length) % DATA.projects.length);
+$('#pdNext').onclick = () => openProject((curProj + 1) % DATA.projects.length);
+
+// Research & Skills
+DATA.research.forEach(([t, d]) => {
+  const b = h('button', 'ri', '<h3>' + t + '</h3><p>' + d + '</p>');
+  b.type = 'button';
+  b.setAttribute('aria-expanded', 'false');
+  b.onclick = () => b.setAttribute('aria-expanded', String(b.classList.toggle('o')));
+  $('#rl').append(b);
+});
+
+Object.entries(DATA.skills).forEach(([k, v]) => {
+  $('#sg').append(h('div', '', '<h3>' + k + '</h3><p>' + v + '</p>'));
+});
+
+// Hero portrait
+document.querySelectorAll('.portrait').forEach(p => {
+  const i = new Image();
+  i.alt = 'Pasham Rakshith Reddy at Global AI Summit Hyderabad 2024';
+  i.onload = () => {
+    fitFrame(p, i.naturalWidth, i.naturalHeight);
+    p.innerHTML = '';
+    p.classList.add('ok');
+    p.appendChild(i);
+  };
+  i.src = p.dataset.src;
+});
+
+// Mobile menu
+const closeM = () => {
+  $('#nl').classList.remove('open');
+  $('#mb').setAttribute('aria-expanded', 'false');
+  $('#mb').textContent = 'Menu';
+};
+$('#mb').onclick = () => {
+  const o = $('#nl').classList.toggle('open');
+  $('#mb').setAttribute('aria-expanded', String(o));
+  $('#mb').textContent = o ? 'Close' : 'Menu';
+};
+$('#nl').onclick = e => { if (e.target.tagName === 'A') closeM(); };
+addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    if ($('#pmodal').classList.contains('open')) closeProject();
+    else closeM();
+  }
+});
+addEventListener('resize', () => { if (innerWidth > 1024) closeM(); });
+
+// Active nav indicator
+const nl = [...document.querySelectorAll('#nl a')];
+const secs = [...document.querySelectorAll('header[id],section[id]')];
+function setActive() {
+  let id = secs[0].id;
+  const y = innerHeight * 0.35;
+  secs.forEach(s => { if (s.getBoundingClientRect().top <= y) id = s.id; });
+  if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) id = 'contact';
+  nl.forEach(a => a.classList.toggle('on', a.hash === '#' + id));
+}
+
+// Winning moments continuous carousel
+(function () {
+  const el = $('#hs'), btn = $('#wmToggle'), SPEED = 26;
+  let pos = 0, last = 0, hold = false, vis = true, t0 = performance.now();
+  let manual = matchMedia('(prefers-reduced-motion:reduce)').matches;
+  const half = () => {
+    const first = el.querySelector('figure');
+    const c = el.querySelector('.cl');
+    return c && first ? c.offsetLeft - first.offsetLeft : 0;
+  };
+  const setBtn = () => {
+    btn.textContent = manual ? 'Play' : 'Pause';
+    btn.setAttribute('aria-pressed', String(manual));
+  };
+  setBtn();
+
+  function frame(t) {
+    const dt = Math.min(64, Math.max(0, t - t0)) / 1000;
+    t0 = t;
+    const hf = half();
+    if (hf > 0 && el.scrollLeft >= hf) {
+      el.scrollLeft -= hf;
+      last = el.scrollLeft;
+    }
+    if (Math.abs(el.scrollLeft - last) > 2) pos = el.scrollLeft;
+    if (!manual && !hold && vis && !document.hidden) {
+      pos += SPEED * dt;
+      if (hf > 0 && pos >= hf) pos -= hf;
+      el.scrollLeft = pos;
+      last = el.scrollLeft;
+    } else {
+      pos = el.scrollLeft;
+      last = pos;
+    }
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+
+  let tt;
+  const pauseTmp = (ms = 1800) => {
+    clearTimeout(tt);
+    hold = true;
+    tt = setTimeout(() => { hold = false; }, ms);
+  };
+  el.addEventListener('mouseenter', () => { clearTimeout(tt); hold = true; }, { passive: true });
+  el.addEventListener('mouseleave', () => { hold = false; }, { passive: true });
+  el.addEventListener('focusin', () => { hold = true; }, { passive: true });
+  el.addEventListener('focusout', () => { hold = false; }, { passive: true });
+  el.addEventListener('touchstart', () => { clearTimeout(tt); hold = true; }, { passive: true });
+  el.addEventListener('touchend', () => pauseTmp(2000), { passive: true });
+  el.addEventListener('wheel', () => pauseTmp(1800), { passive: true });
+  el.addEventListener('click', e => {
+    const p = e.target.closest('.ph');
+    if (p && p.querySelector('video')) { manual = true; setBtn(); }
+  });
+  new IntersectionObserver(es => es.forEach(e => { vis = e.isIntersecting; })).observe(el);
+
+  const go = d => {
+    pauseTmp(1600);
+    const hf = half();
+    if (d < 0 && el.scrollLeft <= 2 && hf) el.scrollLeft = hf;
+    el.scrollBy({ left: d * Math.min(el.clientWidth * 0.72, 460), behavior: 'smooth' });
+  };
+  $('#wmPrev').onclick = () => go(-1);
+  $('#wmNext').onclick = () => go(1);
+  btn.onclick = () => { manual = !manual; setBtn(); };
 })();
-function drawRoute(){const ms=$('#ms'),H=ms.offsetHeight,sv=$('#rt');sv.setAttribute('viewBox','0 0 24 '+H);
- let d='M12 0';stops.forEach((s,i)=>{const y=s.offsetTop+17;d+=' L12 '+(y-60)+' C12 '+(y-30)+' '+(i%2?4:20)+' '+(y-30)+' 12 '+y});d+=' L12 '+H;
- $('#rb').setAttribute('d',d);$('#rp').setAttribute('d',d);const L=$('#rp').getTotalLength();$('#rp').style.strokeDasharray=L;$('#rp').style.strokeDashoffset=L;ms._L=L}
-function onScroll(){setActive();updWM();const max=document.documentElement.scrollHeight-innerHeight;$('#bar').style.width=(scrollY/max*100)+'%';
- const ms=$('#ms'),r=ms.getBoundingClientRect(),p=Math.min(1,Math.max(0,(innerHeight*.5-r.top)/r.height));
- if(ms._L)$('#rp').style.strokeDashoffset=ms._L*(1-p);
- let cur=stops[0];stops.forEach(s=>{if(s.getBoundingClientRect().top<innerHeight*.5)cur=s});
- stops.forEach(s=>s.classList.toggle('act',s===cur));
- if($('#cy').textContent!==cur.dataset.y){$('#cy').textContent=cur.dataset.y;$('#cl').textContent=cur.dataset.p;$('#cn').textContent='0'+(+cur.dataset.i+1)+' / 0'+stops.length}}
-addEventListener('load',()=>{drawRoute();layoutWM();onScroll();if(window.ResizeObserver){let t;new ResizeObserver(()=>{clearTimeout(t);t=setTimeout(()=>{drawRoute();onScroll()},120)}).observe($('#ms'))}});addEventListener('resize',()=>{drawRoute();layoutWM();onScroll()});let tick=false;addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(()=>{onScroll();tick=false})}},{passive:true});
-if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&window.gsap){gsap.registerPlugin(ScrollTrigger);
- gsap.from('.hero h1,.hero .lede,.hero .row',{y:40,opacity:0,duration:1.1,stagger:.14,ease:'power3.out'});
- gsap.from('.portrait',{clipPath:'inset(0 0 100% 0)',duration:1.4,ease:'power3.out'});
- document.querySelectorAll('.rev').forEach(el=>gsap.to(el,{opacity:1,y:0,duration:.9,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 88%'}}));
- document.querySelectorAll('.stop .ph').forEach(p=>{gsap.from(p,{clipPath:'inset(0 100% 0 0)',duration:1.2,ease:'power3.out',scrollTrigger:{trigger:p,start:'top 85%'}});
-  if(matchMedia('(min-width:1025px)').matches)gsap.fromTo(p,{y:-14},{y:14,ease:'none',scrollTrigger:{trigger:p,scrub:true}})})
-}else document.querySelectorAll('.rev').forEach(e=>{e.style.opacity=1;e.style.transform='none'});
-</script></body></html>
+
+// Journey route SVG & scroll state
+const stops = [...document.querySelectorAll('.stop')];
+function drawRoute() {
+  const ms = $('#ms'), H = ms.offsetHeight, sv = $('#rt');
+  if (!H) return;
+  sv.setAttribute('viewBox', '0 0 24 ' + H);
+  let d = 'M12 0';
+  stops.forEach((s, i) => {
+    const y = s.offsetTop + 17;
+    d += ' L12 ' + Math.max(0, y - 60) + ' C12 ' + Math.max(0, y - 30) + ' ' + (i % 2 ? 4 : 20) + ' ' + Math.max(0, y - 30) + ' 12 ' + y;
+  });
+  d += ' L12 ' + H;
+  $('#rb').setAttribute('d', d);
+  $('#rp').setAttribute('d', d);
+  const L = $('#rp').getTotalLength();
+  $('#rp').style.strokeDasharray = L;
+  $('#rp').style.strokeDashoffset = L;
+  ms._L = L;
+}
+
+function onScroll() {
+  setActive();
+  const max = Math.max(1, document.documentElement.scrollHeight - innerHeight);
+  $('#bar').style.width = (scrollY / max * 100) + '%';
+  const ms = $('#ms'), r = ms.getBoundingClientRect();
+  const p = r.height ? Math.min(1, Math.max(0, (innerHeight * 0.5 - r.top) / r.height)) : 0;
+  if (ms._L) $('#rp').style.strokeDashoffset = ms._L * (1 - p);
+  let cur = stops[0];
+  stops.forEach(s => { if (s.getBoundingClientRect().top < innerHeight * 0.5) cur = s; });
+  stops.forEach(s => s.classList.toggle('act', s === cur));
+  if (cur && $('#cy').textContent !== cur.dataset.y) {
+    $('#cy').textContent = cur.dataset.y;
+    $('#cl').textContent = cur.dataset.p;
+  }
+}
+
+addEventListener('load', () => {
+  drawRoute();
+  onScroll();
+  if (window.ResizeObserver) {
+    let t;
+    new ResizeObserver(() => {
+      clearTimeout(t);
+      t = setTimeout(() => {
+        drawRoute();
+        onScroll();
+        if (window.ScrollTrigger) ScrollTrigger.refresh();
+      }, 100);
+    }).observe($('#ms'));
+  }
+});
+addEventListener('resize', () => { drawRoute(); onScroll(); });
+let tick = false;
+addEventListener('scroll', () => {
+  if (!tick) {
+    tick = true;
+    requestAnimationFrame(() => { onScroll(); tick = false; });
+  }
+}, { passive: true });
+
+// Deep-link support for #project-<id>
+function syncHash() {
+  if (location.hash.startsWith('#project-')) {
+    const slug = location.hash.slice(9);
+    const idx = DATA.projects.findIndex(p => p.id === slug);
+    if (idx !== -1) openProject(idx, null, true);
+  } else if ($('#pmodal').classList.contains('open')) {
+    closeProject(true);
+  }
+}
+addEventListener('hashchange', syncHash);
+syncHash();
+
+// Reliable reveal observer (never leaves sections hidden if GSAP fails or jumps past)
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  }, { rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.rev').forEach(el => io.observe(el));
+} else {
+  document.querySelectorAll('.rev').forEach(el => el.classList.add('in'));
+}
+
+// Restrained GSAP motion (optional enhancement only; never hides content)
+if (!matchMedia('(prefers-reduced-motion:reduce)').matches && window.gsap) {
+  gsap.registerPlugin(ScrollTrigger);
+  gsap.from('.hero h1,.hero .lede,.hero .row', { y: 28, opacity: 0, duration: .9, stagger: .12, ease: 'power3.out', clearProps: 'transform,opacity' });
+}
+</script>
+</body>
+</html>
