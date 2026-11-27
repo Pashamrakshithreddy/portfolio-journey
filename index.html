@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="color-scheme" content="light"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pasham Rakshith Reddy — A Journey in Engineering & Research</title>
+<meta name="description" content="Portfolio of Pasham Rakshith Reddy: AI/ML, computer vision, NLP and embedded AI.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500&display=swap">
+<style>
+:root{--bg:#FFFFFF;--cream:#FFF1E4;--ink:#1d1b19;--grey:#6f6a64;--line:#e6dfd7;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Inter',system-ui,sans-serif;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root:not([data-theme="light"]){--bg:#FFFFFF;--cream:#FFF1E4;--ink:#1d1b19}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.7 var(--sans)}
+a{color:inherit}h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;line-height:1.02}
+h2{font-size:clamp(2.2rem,5vw,4.2rem)}
+.meta{font:500 .72rem var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--grey)}
+section{padding:110px 6vw}.wrap{max-width:1160px;margin:auto}.cream{background:var(--cream)}
+#bar{position:fixed;top:0;left:0;height:2px;background:var(--ink);width:0;z-index:30}
+nav{position:fixed;top:2px;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:16px 6vw;background:rgba(255,255,255,.88);backdrop-filter:blur(8px)}
+nav b{font:500 1.25rem var(--serif);color:#1d1b19}nav .l{display:flex;gap:26px}
+nav .l a{text-decoration:none;font:.8rem var(--sans);color:var(--grey);padding:4px 0;background:linear-gradient(var(--ink),var(--ink)) 0 100%/0 1px no-repeat;transition:.35s}
+nav .l a:hover,nav .l a.on{color:var(--ink);background-size:100% 1px}
+#mb{display:none;-webkit-appearance:none;appearance:none;background:#fff;color:#1d1b19;-webkit-text-fill-color:#1d1b19;border:1px solid #1d1b19;font:500 .85rem var(--sans);letter-spacing:.06em;cursor:pointer;border-radius:0}
+.hero{min-height:100svh;display:grid;grid-template-columns:1.2fr .8fr;gap:6vw;align-items:center;padding-top:130px}
+.hero h1{font-size:clamp(2.6rem,7vw,5.6rem)}.hero h1 i{color:var(--grey)}
+.lede{font:italic 1.7rem/1.25 var(--serif);margin:1.6rem 0 1rem}
+.row{display:flex;flex-wrap:wrap;gap:12px 26px;margin-top:1.6rem;align-items:center}
+.btn{padding:13px 26px;background:var(--ink);color:#fff;text-decoration:none;font:.8rem var(--sans);letter-spacing:.06em;transition:.3s}.btn:hover{background:#4a443d}
+.tl{font:.85rem var(--sans);text-decoration:none;border-bottom:1px solid var(--ink)}
+.ph{position:relative;background:var(--cream);border:1px dashed #cdbfae;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;font:.68rem var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--grey);overflow:hidden}
+.ph img,.ph video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.portrait{aspect-ratio:4/5;max-height:72vh}
+.two{display:grid;grid-template-columns:1fr 1.2fr;gap:6vw}
+.tags{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:1.4rem}.tags span{font:italic 1.2rem var(--serif);border-bottom:1px solid var(--line)}
+/* journey */
+.journey{position:relative;padding:110px 6vw 60px}
+.jgrid{display:grid;grid-template-columns:300px 1fr;gap:5vw;max-width:1160px;margin:auto}
+.sticky{position:sticky;top:90px;align-self:start;height:max-content}
+.yr{font:400 clamp(5rem,11vw,9rem)/.9 var(--serif);transition:opacity .4s}
+.loc{font:italic 1.4rem var(--serif);margin-top:.6rem;color:var(--grey)}
+.ms{position:relative;padding-left:46px}
+.route{position:absolute;left:0;top:0;width:24px;height:100%}
+.route path{fill:none;stroke:var(--line);stroke-width:1.5}.route #rp{stroke:var(--ink)}
+.stop{padding:0 0 130px;position:relative}
+.stop:before{content:"";position:absolute;left:-39px;top:12px;width:11px;height:11px;border:1px solid var(--ink);background:var(--bg);border-radius:50%;transition:.4s}
+.stop.act:before{background:var(--ink)}
+.stop .yy{display:none}
+.stop h3{font-size:clamp(1.8rem,3.4vw,2.6rem);margin:.4rem 0 .8rem}
+.stop .ph{aspect-ratio:3/2;margin:1.4rem 0}.stop .ph.b{aspect-ratio:4/5;width:60%;margin-left:auto;margin-top:-4rem;box-shadow:0 0 0 10px var(--bg)}
+.note{font:.78rem var(--sans);color:var(--grey);background:var(--cream);padding:8px 12px;display:inline-block}
+/* achievements */
+.ach{display:grid;grid-template-columns:140px 1fr;gap:24px;padding:26px 0;border-top:1px solid #e5d3bf;align-items:baseline}
+.ach b{font:400 2rem var(--serif)}.ach p{margin:0}
+/* gallery */
+.hs{display:flex;gap:2.5vw;overflow-x:auto;padding:0 6vw 30px;scroll-snap-type:x proximity}
+.hs figure{margin:0;flex:none;width:min(70vw,640px);scroll-snap-align:start}.hs .ph{aspect-ratio:3/2}.hs figure:nth-child(even) .ph{aspect-ratio:4/5;margin-top:40px}
+.hs figcaption{font:italic 1.05rem var(--serif);color:var(--grey);margin-top:8px}
+/* projects */
+.pj{display:grid;grid-template-columns:1fr 1fr;gap:5vw;padding:70px 0;border-top:1px solid var(--line);align-items:center}
+.pj:nth-child(even) .ph{order:2}.pj .ph{aspect-ratio:16/11;transition:transform .8s}.pj:hover .ph{transform:scale(1.015)}
+.pj h3{font-size:clamp(2.2rem,4.5vw,3.6rem)}.pj .st{font:.8rem var(--sans);color:var(--grey);margin:1rem 0}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:36px}.sk h3{font-size:1.6rem;border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:10px}.sk p{margin:0;color:var(--grey);font-size:.95rem}
+.ri{border-top:1px solid var(--line);padding:18px 0;cursor:pointer;display:grid;grid-template-columns:1fr 2fr;gap:3vw;background:none;border-left:0;border-right:0;border-bottom:0;width:100%;text-align:left;font:inherit;color:inherit}
+.ri h3{font-size:1.9rem}.ri p{margin:0;color:var(--grey);opacity:.0;max-height:0;overflow:hidden;transition:.45s}.ri:hover p,.ri:focus-visible p,.ri.o p{opacity:1;max-height:120px}
+.cta{text-align:center}.cta h2{max-width:900px;margin:1rem auto 2rem}
+footer{padding:36px 6vw;text-align:center;font:.75rem var(--sans);color:var(--grey);border-top:1px solid var(--line)}
+.rev{opacity:0;transform:translateY(32px)}
+@media(max-width:1024px){nav .l{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:8px 6vw 16px;gap:0;max-height:calc(100svh - 64px);overflow-y:auto;border-top:1px solid var(--line);box-shadow:0 12px 24px rgba(0,0,0,.06)}nav .l.open{display:flex}nav .l a{padding:14px 0;font-size:1rem;border-bottom:1px solid var(--line);background:none}#mb{display:block;min-height:44px;min-width:72px;padding:0 16px}.jgrid{grid-template-columns:1fr}.sticky{display:none}.stop .yy{display:block;font:400 4.5rem/1 var(--serif)}.hero{padding-top:110px}.portrait{max-height:60vh;max-width:460px}}
+@media(max-width:820px){
+ .hero,.two,.pj,.ri{grid-template-columns:1fr}.pj:nth-child(even) .ph{order:0}section{padding:80px 6vw}
+ .jgrid{grid-template-columns:1fr}.sticky{display:none}.stop .yy{display:block;font:400 4.5rem/1 var(--serif)}.stop .ph.b{width:75%}.ach{grid-template-columns:1fr;gap:4px}}
+html{overflow-x:clip}img,video{max-width:100%}.btn,.tl{min-height:44px;display:inline-flex;align-items:center}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}.btn:active{transform:scale(.98)}.ri:active,#mb:active{background:var(--cream)}
+@media(hover:none){.ri p{opacity:1;max-height:200px}.pj:hover .ph{transform:none}}
+@media(max-width:520px){.hs figure{width:82vw}.hs{overscroll-behavior-x:contain}.meta{font-size:.78rem}.hero h1{word-break:normal;overflow-wrap:anywhere}.row{gap:10px 18px}.stop{padding-bottom:90px}}
+@media(max-height:480px) and (orientation:landscape){.hero{min-height:auto;padding-top:90px;padding-bottom:50px}.portrait{max-height:70vh}}
+@media(min-width:1700px){.wrap,.jgrid{max-width:1400px}body{font-size:18px}.hero h1{font-size:6.5rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rev{opacity:1!important;transform:none!important}}
+:root{--max:1160px;--pad:max(6vw,calc((100% - var(--max))/2));--secy:clamp(72px,9vw,120px)}
+@media(min-width:1700px){:root{--max:1400px}}
+nav,section,.journey,.hero,footer{padding-left:var(--pad);padding-right:var(--pad)}
+section,.journey{padding-top:var(--secy);padding-bottom:var(--secy)}
+.wrap,.jgrid{max-width:none;margin-left:0;margin-right:0}
+.hero{padding-top:calc(var(--secy) + 40px);padding-bottom:var(--secy)}
+.hs{padding-left:var(--pad);padding-right:var(--pad);scroll-padding-left:var(--pad)}
+.tl{border-bottom:0;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
+@media(max-height:480px) and (orientation:landscape){.hero{padding-top:90px;padding-bottom:50px}}
+@media(max-width:1024px){.two,.pj,.ri{grid-template-columns:1fr}.pj:nth-child(even) .ph{order:0}.two{gap:2rem}}
+.wm-pin{padding:var(--secy) 0}
+.hs{display:flex;gap:2.5vw;overflow-x:auto;scroll-snap-type:none;scrollbar-width:thin;padding-bottom:12px}.hs figure{flex:none}
+.hs figure,.hs figure:nth-child(even){width:auto;margin:0}.hs .ph,.hs figure:nth-child(even) .ph{height:clamp(200px,46svh,440px);aspect-ratio:3/2;width:auto;margin-top:0}.hs figure:nth-child(even) .ph{aspect-ratio:4/5}
+.wmc{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:0 var(--pad);margin-top:1.4rem}.wmc button{min-height:44px;min-width:44px;padding:0 16px;background:#fff;border:1px solid #1d1b19;color:#1d1b19;font:500 .8rem var(--sans);cursor:pointer;border-radius:0}.wmc button:hover{background:var(--cream)}.wmc .meta{flex:1 1 220px}
+</style></head><body>
+<div id="bar"></div>
+<nav aria-label="Primary"><b>P. Rakshith Reddy</b><button id="mb" aria-expanded="false">Menu</button>
+<div class="l" id="nl"><a href="#home">Home</a><a href="#about">About</a><a href="#journey">Journey</a><a href="#achievements">Achievements</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero" id="home"><div>
+<p class="meta">AI / ML · Research-oriented engineer</p>
+<h1>Pasham<br>Rakshith <i>Reddy</i></h1>
+<p class="lede">Building ideas. Exploring intelligence. Creating impact.</p>
+<p style="max-width:520px;color:var(--grey)">Computer Science (Data Science) student working on computer vision, NLP, multimodal learning and embedded AI.</p>
+<div class="row"><a class="btn" href="media/cv.pdf">View CV</a><a class="tl" href="#journey">Explore my journey ↓</a><a class="tl" href="https://github.com/Pashamrakshithreddy">GitHub</a><a class="tl" href="https://www.linkedin.com/in/pashamrakshithreddy/">LinkedIn</a></div></div>
+<div class="ph portrait" data-src="media/profile/profile.jpg">Profile photo — media/profile/profile.jpg</div></header>
+
+<section id="about" class="cream"><div class="wrap two"><h2 class="rev">An engineer learning to ask better questions.</h2>
+<div class="rev"><p>I study Computer Science and Engineering with a specialisation in Data Science, and I'm drawn to problems where intelligence meets the physical world.</p><p>Hackathons and project work have shaped how I build; research is where I want to go deeper.</p>
+<div class="tags"><span>Artificial Intelligence</span><span>Machine Learning</span><span>Computer Vision</span><span>NLP</span><span>Multimodal Learning</span><span>Applied AI</span></div></div></div></section>
+
+<section class="journey" id="journey"><div class="wrap" style="margin-bottom:60px"><p class="meta">My journey</p><h2>Years, places, people.</h2></div>
+<div class="jgrid"><aside class="sticky" aria-live="polite"><div class="yr" id="cy">2023</div><div class="loc" id="cl">Beginning</div><p class="meta" style="margin-top:1.2rem" id="cn">01 / 04</p></aside>
+<div class="ms" id="ms"><svg class="route" id="rt" preserveAspectRatio="none" aria-hidden="true"><path id="rb"/><path id="rp"/></svg></div></div></section>
+
+<section id="achievements" class="cream"><div class="wrap"><p class="meta">Recognition</p><h2 class="rev" style="margin-bottom:2rem">Achievements.</h2><div id="al"></div>
+<p class="note" style="margin-top:1.6rem">To verify against CV and certificates before publishing. Patent is filed, not granted.</p></div></section>
+
+<section class="wm" style="padding:0"><div class="wm-pin"><div class="wrap" style="padding-inline:var(--pad)"><p class="meta">Moments</p><h2 class="rev" style="margin-bottom:1.5rem">Winning moments.</h2></div><div class="hs" id="hs" role="list" aria-label="Winning moments"></div><div class="wmc"><button id="wmPrev" aria-label="Previous photos">←</button><button id="wmNext" aria-label="Next photos">→</button><button id="wmToggle" aria-pressed="false">Pause</button><span class="meta">Scrolls slowly by itself · pauses on hover or touch · swipe or use arrows to move manually</span></div></div></section>
+
+<section id="projects"><div class="wrap"><p class="meta">Selected work</p><h2 class="rev">Projects.</h2><div id="pl"></div></div></section>
+
+<section id="research" class="cream"><div class="wrap"><p class="meta">Research interests</p><h2 class="rev" style="margin-bottom:2rem">Where I'm headed.</h2><div id="rl"></div>
+<p style="max-width:640px;margin-top:2.4rem">I'm keen to work with faculty and research groups on these questions, through internships and collaborations.</p></div></section>
+
+<section id="education"><div class="wrap"><p class="meta">Education</p><h2 class="rev" style="margin-bottom:2rem">Academic path.</h2>
+<div class="ach"><b>2023–2027</b><p><strong>CMR College of Engineering and Technology</strong><br>B.Tech, Computer Science and Engineering — Data Science</p></div>
+<div class="ach"><b>2024–2025</b><p><strong>IIT Ropar</strong><br>Minor in Artificial Intelligence</p></div>
+<p class="note">CGPA omitted until confirmed against latest CV.</p></div></section>
+
+<section id="skills" class="cream"><div class="wrap"><p class="meta">Skills</p><h2 class="rev" style="margin-bottom:2rem">Toolkit.</h2><div class="sk" id="sg"></div></div></section>
+
+<section id="contact" class="cta"><p class="meta">Contact</p><h2 class="rev">Every journey begins with an idea. Let's build the next one.</h2>
+<div class="row" style="justify-content:center"><a class="btn" href="mailto:YOUR_EMAIL_HERE">Email</a><a class="tl" href="https://www.linkedin.com/in/pashamrakshithreddy/">LinkedIn</a><a class="tl" href="https://github.com/Pashamrakshithreddy">GitHub</a><a class="tl" href="media/cv.pdf">Download CV</a></div></section>
+<footer>© 2026 Pasham Rakshith Reddy</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+// ===== CENTRAL CONFIG — edit only here. Media under media/... =====
+const DATA={
+milestones:[
+{year:"2023",place:"CMR College of Engineering and Technology",title:"The engineering journey begins",text:"Started B.Tech in CSE (Data Science). Add what happened this year.",photos:["media/journey/2023-a.jpg"]},
+{year:"2024",place:"IIT Ropar · add location",title:"AI learning and early innovation",text:"Began the Minor in Artificial Intelligence. Add hackathons, dates and places once verified.",photos:["media/journey/2024-a.jpg","media/journey/2024-b.jpg"]},
+{year:"2025",place:"Add event locations",title:"Hackathons, projects, podiums",text:"Add verified events, e.g. IET K.K. Wagh Expo 2025, with dates and photos.",photos:["media/journey/2025-a.jpg","media/journey/2025-b.jpg"]},
+{year:"2026",place:"Add location",title:"Research-oriented work",text:"Add verified milestones, videos and new opportunities.",photos:["media/journey/2026-a.jpg"]}],
+achievements:[["Patent filed","National patent filed — 3D-to-2D Motion Conversion System (IoT sensor fusion, custom noise filtering)."],["13+","National hackathon podium finishes."],["Guinness record","Contributor through Global Agentathon."],["Runner-up","JIGNASA 2K24"],["2nd runner-up","B2B 2K24"],["3rd runner-up","IET K.K. Wagh Expo 2025"],["Top 5","IIIT Bhubaneswar National Hackathon"]],
+gallery:[["media/hackathons/photo1.jpg","Add caption"],["media/achievements/trophy1.jpg","Add caption"],["media/certificates/cert1.jpg","Add caption"],["media/winning-videos/win1.mp4","Winning-moment video","video"],["media/events/event1.jpg","Add caption"]],
+projects:[
+["PixeLR8","IMU-based 3D-to-2D motion conversion","Patent-filed system turning hand movements into text using MPU6050 data, sensor fusion and custom C++ noise filtering.","MPU6050 · Sensor fusion · C++ · Embedded · IoT","pixelr8"],
+["SHIELD AI","AI-generated content detection","Multimodal detection of AI-generated or manipulated media.","Deep Learning · Computer Vision · Multimodal","shield"],
+["HeritageLens","Digital heritage preservation with Bodhan AI","Preserves oral histories, manuscripts and regional-language knowledge; originals stay separate from transcripts, translations, OCR and narration.","indic-transcribe · translate · transliterate · ocr · speak","heritagelens"],
+["OmniTask","Intelligent autonomous assistant","Automates operating-system and business workflows through agentic task execution.","Agentic AI · Automation","omnitask"],
+["SkillExchange","Peer-to-peer skill matching","NLP-based skill discovery and recommendation on a scalable architecture.","NLP · Recommendation","skillexchange"]],
+research:[["Computer Vision","Visual understanding and recognition in real-world conditions."],["Natural Language Processing","Language technologies, including Indic languages."],["Multimodal Learning","Combining vision, text and audio."],["Deep Learning Systems","Efficient, reliable model design."],["Edge & Embedded AI","Intelligence on sensors and constrained hardware."]],
+skills:{"AI & ML":"PyTorch, TensorFlow, OpenCV, Scikit-learn, Transformers, Vision-Language Models","Programming":"Python, C++, C, JavaScript, Java, SQL","Embedded & IoT":"MPU6050, BLE5, Embedded C, SIM800L, Arduino","Cloud & Engineering":"AWS, Docker, Kubernetes, Redis, WebSockets, CI/CD, Git"}};
+
+const $=s=>document.querySelector(s),h=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.innerHTML=x;return e};
+function media(src,label,cls,vid){const p=h('div','ph '+(cls||''),'<span>Placeholder<br>'+src+'</span>');
+ if(vid){p.innerHTML='<span>▶ '+label+'<br>'+src+'</span>';p.style.cursor='pointer';p.tabIndex=0;const go=()=>{const v=h('video');v.controls=true;v.playsInline=true;v.preload='none';v.src=src;p.appendChild(v);v.play().catch(()=>{})};p.onclick=go;p.onkeydown=e=>e.key==='Enter'&&go()}
+ else{const i=new Image();i.loading='lazy';i.alt=label;i.onload=()=>{p.innerHTML='';p.style.border='0';p.appendChild(i)};i.src=src}return p}
+DATA.milestones.forEach((m,i)=>{const s=h('article','stop');s.dataset.y=m.year;s.dataset.p=m.place;s.dataset.i=i;
+ s.innerHTML='<div class="yy">'+m.year+'</div><p class="meta">'+m.place+'</p><h3>'+m.title+'</h3><p style="max-width:520px">'+m.text+'</p><span class="note">Verify dates & location</span>';
+ s.append(media(m.photos[0],m.title+' photo'));if(m.photos[1])s.append(media(m.photos[1],m.title+' photo','b'));$('#ms').append(s)});
+DATA.achievements.forEach(([a,b])=>$('#al').append(h('div','ach rev','<b>'+a+'</b><p>'+b+'</p>')));
+[0,1].forEach(k=>DATA.gallery.forEach(([s,c,v])=>{const f=h('figure');if(k){f.setAttribute('aria-hidden','true');f.className='cl'}f.append(media(s,c,'',v));f.append(h('figcaption','',c));$('#hs').append(f)}));
+DATA.projects.forEach(([n,t,d,st,dir])=>{const e=h('article','pj');e.append(media('media/projects/'+dir+'/cover.jpg',n+' screenshot'));
+ e.append(h('div','rev','<p class="meta">'+t+'</p><h3>'+n+'</h3><p>'+d+'</p><p class="st">'+st+'</p><p class="note">Problem · solution · links — add when verified</p>'));$('#pl').append(e)});
+DATA.research.forEach(([t,d])=>{const b=h('button','ri','<h3>'+t+'</h3><p>'+d+'</p>');b.setAttribute('aria-expanded','false');b.onclick=()=>b.setAttribute('aria-expanded',b.classList.toggle('o'));$('#rl').append(b)});
+Object.entries(DATA.skills).forEach(([k,v])=>$('#sg').append(h('div','','<h3>'+k+'</h3><p>'+v+'</p>')));
+document.querySelectorAll('.portrait').forEach(p=>{const i=new Image();i.alt='Pasham Rakshith Reddy';i.onload=()=>{p.innerHTML='';p.style.border='0';p.appendChild(i)};i.src=p.dataset.src});
+const closeM=()=>{$('#nl').classList.remove('open');$('#mb').setAttribute('aria-expanded','false');$('#mb').textContent='Menu'};
+$('#mb').onclick=()=>{const o=$('#nl').classList.toggle('open');$('#mb').setAttribute('aria-expanded',o);$('#mb').textContent=o?'Close':'Menu'};$('#nl').onclick=closeM;addEventListener('keydown',e=>e.key==='Escape'&&closeM());addEventListener('resize',()=>innerWidth>1024&&closeM());
+// active nav
+const nl=[...document.querySelectorAll('#nl a')];
+const secs=[...document.querySelectorAll('header[id],section[id]')];function setActive(){let id=secs[0].id;const y=innerHeight*.35;secs.forEach(s=>{if(s.getBoundingClientRect().top<=y)id=s.id});if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)id='contact';nl.forEach(a=>a.classList.toggle('on',a.hash==='#'+id))}
+// progress bar + journey state
+const stops=[...document.querySelectorAll('.stop')];
+const wmTr=$('#hs');function layoutWM(){}
+function updWM(){}
+(function(){const el=wmTr,btn=$('#wmToggle'),SPEED=28;let pos=0,last=0,hold=false,vis=true,t0=0,manual=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const half=()=>{const c=el.querySelector('.cl');return c?c.offsetLeft-el.querySelector('figure').offsetLeft:0};
+const setBtn=()=>{btn.textContent=manual?'Play':'Pause';btn.setAttribute('aria-pressed',String(manual))};setBtn();
+function frame(t){const dt=Math.min(64,t-t0)/1000;t0=t;const hf=half();
+ if(hf>0&&el.scrollLeft>=hf){el.scrollLeft-=hf;last=el.scrollLeft}
+ if(Math.abs(el.scrollLeft-last)>2)pos=el.scrollLeft;
+ if(!manual&&!hold&&vis&&!document.hidden){pos+=SPEED*dt;if(hf>0&&pos>=hf)pos-=hf;el.scrollLeft=pos;last=el.scrollLeft}else{pos=el.scrollLeft;last=pos}
+ requestAnimationFrame(frame)}
+requestAnimationFrame(frame);
+const on=(e,f)=>el.addEventListener(e,f,{passive:true});let tt;
+on('mouseenter',()=>hold=true);on('mouseleave',()=>hold=false);on('focusin',()=>hold=true);on('focusout',()=>hold=false);
+on('touchstart',()=>{clearTimeout(tt);hold=true});on('touchend',()=>{tt=setTimeout(()=>hold=false,1800)});
+el.addEventListener('click',e=>{const p=e.target.closest('.ph');if(p&&p.querySelector('video')){manual=true;setBtn()}});
+new IntersectionObserver(es=>es.forEach(e=>vis=e.isIntersecting)).observe(el);
+const go=d=>{clearTimeout(tt);hold=true;const hf=half();if(d<0&&el.scrollLeft<=2&&hf)el.scrollLeft=hf;el.scrollBy({left:d*el.clientWidth*.7,behavior:'smooth'});tt=setTimeout(()=>hold=false,1500)};
+$('#wmPrev').onclick=()=>go(-1);$('#wmNext').onclick=()=>go(1);btn.onclick=()=>{manual=!manual;setBtn()};
+})();
+function drawRoute(){const ms=$('#ms'),H=ms.offsetHeight,sv=$('#rt');sv.setAttribute('viewBox','0 0 24 '+H);
+ let d='M12 0';stops.forEach((s,i)=>{const y=s.offsetTop+17;d+=' L12 '+(y-60)+' C12 '+(y-30)+' '+(i%2?4:20)+' '+(y-30)+' 12 '+y});d+=' L12 '+H;
+ $('#rb').setAttribute('d',d);$('#rp').setAttribute('d',d);const L=$('#rp').getTotalLength();$('#rp').style.strokeDasharray=L;$('#rp').style.strokeDashoffset=L;ms._L=L}
+function onScroll(){setActive();updWM();const max=document.documentElement.scrollHeight-innerHeight;$('#bar').style.width=(scrollY/max*100)+'%';
+ const ms=$('#ms'),r=ms.getBoundingClientRect(),p=Math.min(1,Math.max(0,(innerHeight*.5-r.top)/r.height));
+ if(ms._L)$('#rp').style.strokeDashoffset=ms._L*(1-p);
+ let cur=stops[0];stops.forEach(s=>{if(s.getBoundingClientRect().top<innerHeight*.5)cur=s});
+ stops.forEach(s=>s.classList.toggle('act',s===cur));
+ if($('#cy').textContent!==cur.dataset.y){$('#cy').textContent=cur.dataset.y;$('#cl').textContent=cur.dataset.p;$('#cn').textContent='0'+(+cur.dataset.i+1)+' / 0'+stops.length}}
+addEventListener('load',()=>{drawRoute();layoutWM();onScroll();if(window.ResizeObserver){let t;new ResizeObserver(()=>{clearTimeout(t);t=setTimeout(()=>{drawRoute();onScroll()},120)}).observe($('#ms'))}});addEventListener('resize',()=>{drawRoute();layoutWM();onScroll()});let tick=false;addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(()=>{onScroll();tick=false})}},{passive:true});
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&window.gsap){gsap.registerPlugin(ScrollTrigger);
+ gsap.from('.hero h1,.hero .lede,.hero .row',{y:40,opacity:0,duration:1.1,stagger:.14,ease:'power3.out'});
+ gsap.from('.portrait',{clipPath:'inset(0 0 100% 0)',duration:1.4,ease:'power3.out'});
+ document.querySelectorAll('.rev').forEach(el=>gsap.to(el,{opacity:1,y:0,duration:.9,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 88%'}}));
+ document.querySelectorAll('.stop .ph').forEach(p=>{gsap.from(p,{clipPath:'inset(0 100% 0 0)',duration:1.2,ease:'power3.out',scrollTrigger:{trigger:p,start:'top 85%'}});
+  if(matchMedia('(min-width:1025px)').matches)gsap.fromTo(p,{y:-14},{y:14,ease:'none',scrollTrigger:{trigger:p,scrub:true}})})
+}else document.querySelectorAll('.rev').forEach(e=>{e.style.opacity=1;e.style.transform='none'});
+</script></body></html>
